@@ -34,7 +34,7 @@ Records in this repository use the **GPS Vocabulary**, a controlled
 RDF vocabulary for vintage Japanese computer-game cataloging,
 published at:
 
-> **https://gamepres.org/ns/gps**
+> **https://www.gamepres.org/vocab**
 
 The vocabulary covers media types, platforms, identifier schemes,
 and organization types specific to the Japanese vintage game market.
@@ -61,12 +61,6 @@ gacn/
     └── workflows/             Automated regeneration
 ```
 
-## Mirrors
-
-The canonical source is this repository. Mirrors:
-
-- _(Mirror locations will be listed here once established.)_
-
 ## How to cite
 
 When citing data from this catalog in academic or curatorial work,
@@ -90,13 +84,14 @@ and the 1990s. GPS maintains a physical archive of original software
 and packaging, performs long-term bit-preservation of original media,
 and publishes catalog metadata for research and curatorial use.
 
-More information: **https://www.gamepres.org/**
+More information: **https://www.gamepres.org/en/**
 
 ## Contact
 
 For questions about the catalog, the vocabulary, or collaborations:
 
-- Website: https://www.gamepres.org/
+- Contact form: https://www.gamepres.org/en/contact-visitor/
+- Website: https://www.gamepres.org/en/
 - GitHub issues: https://github.com/gamepres/gacn/issues
 
 ---
@@ -106,17 +101,15 @@ For questions about the catalog, the vocabulary, or collaborations:
 # GACN — ゲームアーカイブ管理番号
 
 特定非営利活動法人ゲーム保存協会(Game Preservation Society)が公開する、
-日本のヴィンテージコンピューター・コンソールゲームの
-RDF/JSON-LD 形式カタログです。
+日本のレトロゲームの RDF/JSON-LD 形式カタログです。
 
 ## GACN とは
 
 **GACN**(Game Archive Control Number / ゲームアーカイブ管理番号)は、
-ゲーム保存協会(GPS)がアーカイブに収蔵する各ヴィンテージ日本製
-コンピューター/コンソールゲームの個別版に付与する永続的識別子です。
-各 GACN は、抽象的な「タイトル」ではなく、特定のプラットフォーム・
-特定の流通形態で発売された具体的な版(エディション)一件一件に
-対応しています。
+ゲーム保存協会(GPS)がアーカイブに収蔵する日本のレトロゲームの
+各版(エディション)に付与する永続的識別子です。各 GACN は、
+抽象的な「タイトル」ではなく、特定のプラットフォーム・特定の
+流通形態で発売された具体的な版一件一件に対応しています。
 
 本リポジトリは、そのカタログ全体を Linked Open Data として公開します:
 
@@ -130,14 +123,14 @@ RDF/JSON-LD 形式カタログです。
 
 ## 使用語彙
 
-本リポジトリのレコードは、ヴィンテージ日本製コンピューターゲームの
-目録作成のために設計された制御された RDF 語彙である
-**GPS Vocabulary** を使用しています。公開場所:
+本リポジトリのレコードは、日本のレトロゲーム目録作成のために
+設計された制御された RDF 語彙である **GPS Vocabulary** を使用しています。
+公開場所:
 
-> **https://gamepres.org/ns/gps**
+> **https://www.gamepres.org/vocab**
 
 この語彙は、メディア形態、プラットフォーム、識別子スキーム、
-組織種別など、日本のヴィンテージゲーム市場に固有の概念をカバー
+組織種別など、日本のレトロゲーム市場に固有の概念をカバー
 します。[schema.org](https://schema.org) を拡張し、対象領域が
 重複する範囲では[文化庁メディア芸術データベース(MADB)](https://mediaarts-db.bunka.go.jp/)
 と互換性を保ちつつ、MADB が扱わない領域についてはより細粒度の
@@ -161,12 +154,6 @@ gacn/
     └── workflows/             自動再生成
 ```
 
-## ミラー
-
-正本(canonical source)は本リポジトリです。ミラー:
-
-- _(ミラー先が確定次第、ここに掲載します。)_
-
 ## 引用方法
 
 学術・学芸的用途で本カタログのデータを引用する場合は、
@@ -183,12 +170,11 @@ gacn/
 
 ## ゲーム保存協会について
 
-ゲーム保存協会は、日本のヴィンテージコンピューター・コンソール
-ゲーム(特に 1970 年代後半から 1990 年代にかけて発売されたソフトウェア)
-の保存を目的とする東京の認定NPO法人です。オリジナル媒体・
-パッケージの物理アーカイブの運営、オリジナルメディアの長期
-ビット保存、研究・学芸用途向けのカタログメタデータの公開を
-行っています。
+ゲーム保存協会は、日本のレトロゲーム(特に 1970 年代後半から
+1990 年代にかけて発売されたソフトウェア)の保存を目的とする東京の
+特定非営利活動法人です。オリジナル媒体・パッケージの物理アーカイブ
+の運営、オリジナルメディアの長期ビット保存、研究・学芸用途向けの
+カタログメタデータの公開を行っています。
 
 詳細:**https://www.gamepres.org/**
 
@@ -196,5 +182,6 @@ gacn/
 
 カタログ・語彙・連携に関するお問い合わせ:
 
+- お問い合わせフォーム:https://www.gamepres.org/contact-visitor/
 - ウェブサイト:https://www.gamepres.org/
 - GitHub Issues:https://github.com/gamepres/gacn/issues
