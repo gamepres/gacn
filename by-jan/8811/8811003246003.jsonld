@@ -1,0 +1,136 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811003246003",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "satsui no kuchizuke",
+        "@language": "ja-Latn"
+      },
+      "殺意の接吻",
+      {
+        "@value": "サツイ ノ クチヅケ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "satsui no kuchizuke",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "殺意の接吻",
+    "schema:brand": "リバーヒルソフト (Riverhill Soft)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社リバーヒルソフト",
+        {
+          "@value": "Kabushiki Gaisha Riverhill Soft",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャリバーヒルソフト",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "リバーヒルソフト"
+    },
+    "schema:price": "5,800円",
+    "schema:gtin": "4967652101034",
+    "schema:gamePlatform": "FM-77",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy3_5_2D"
+    },
+    "ma:mediaFormat": "3.5インチ フロッピーディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811003246003",
+    "gps:warrantedHardware": [
+      "X1 （パソコンテレビ）"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003246003#A-01",
+        "@type": "gps:PhysicalMedium",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 1,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy3_5_2D"
+        },
+        "gps:writeProtected": false,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": false
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20181118-0014.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2018-11-18",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811003246003",
+      "ma:materialIdentifier": "8811003246003",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

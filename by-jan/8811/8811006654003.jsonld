@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811006654003",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "misty 4",
+        "@language": "ja-Latn"
+      },
+      "Misty ④",
+      {
+        "@value": "ミスティ フォー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "misuti fō",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "Misty ④",
+    "schema:brand": "データウエスト (Data West)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "データウエスト株式会社",
+        {
+          "@value": "Data West Kabushiki Gaisha",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "データウエストカブシキガイシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "データウエスト"
+    },
+    "schema:price": "5,000円",
+    "schema:gtin": "4988708018021",
+    "schema:gamePlatform": "PC-9801VM/UM",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2HD"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811006654003",
+    "gps:warrantedHardware": [
+      "PC-9801M2"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811006654003#A-01",
+        "@type": "gps:PhysicalMedium",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 1,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": false,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811006654003",
+      "ma:materialIdentifier": "8811006654003",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

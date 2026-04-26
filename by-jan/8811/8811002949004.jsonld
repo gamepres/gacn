@@ -1,0 +1,106 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811002949004",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "flappy limited '85",
+        "@language": "ja-Latn"
+      },
+      "フラッピー リミテッド'85",
+      {
+        "@value": "フラッピー リミテッド エイティーファイブ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "furappī rimiteddo eitīfaibu",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "フラッピー リミテッド'85",
+    "schema:brand": "デービーソフト (dB-SOFT)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "デービーソフト株式会社",
+        {
+          "@value": "dB-Soft Kabushiki Gaisha",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "デービーソフトカブシキガイシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "デービーソフト"
+    },
+    "schema:price": "5,800円",
+    "schema:gamePlatform": "MSX",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CartridgeMSX"
+    },
+    "ma:mediaFormat": "ロムカセット ロム",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811002949004",
+    "gps:warrantedHardware": [
+      "ML-8000(MSX)"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811002949004",
+      "ma:materialIdentifier": "8811002949004",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811003645004",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "3-d golf simulation",
+        "@language": "ja-Latn"
+      },
+      "3-D ゴルフシミュレーション",
+      {
+        "@value": "スリーディー ゴルフ シミュレーション",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "surīdī gorufu shimyurēshon",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "3-D ゴルフシミュレーション",
+    "schema:brand": "ティーアンドイーソフト (T&E Soft)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社ティーアンドイーソフト",
+        {
+          "@value": "Kabushiki Gaisha T&E Soft",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャティーアンドイーソフト",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ティーアンドイーソフト"
+    },
+    "schema:price": "4,000円",
+    "schema:gamePlatform": "X1/C/F",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CassetteData"
+    },
+    "ma:mediaFormat": "コンパクトカセット 磁気テープ",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811003645004",
+    "gps:warrantedHardware": [
+      "X68000"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20220922-0013.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2022-09-22",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811003645004",
+      "ma:materialIdentifier": "8811003645004",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

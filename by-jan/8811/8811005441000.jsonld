@@ -1,0 +1,150 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811005441000",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "zorni exerion-ii",
+        "@language": "ja-Latn"
+      },
+      "ゾルニ EXERION-II",
+      {
+        "@value": "ゾルニ エクセリオン ツー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "zoruni ekuserion tsū",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ゾルニ EXERION-II",
+    "schema:brand": "東芝 (Toshiba)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社東芝",
+        {
+          "@value": "Kabushiki Gaisha Toshiba",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャトウシバ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "東芝"
+    },
+    "schema:price": "4,800円",
+    "schema:gamePlatform": "MSX",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CartridgeMSX"
+    },
+    "ma:mediaFormat": "ロムカセット ロム",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811005441000",
+    "gps:warrantedHardware": [
+      "PC-9801BA/U2",
+      "PC-9801BA2/U2",
+      "PC-9801BA3/U2",
+      "PC-9801BS2/U2",
+      "PC-9801BX/U2",
+      "PC-9801BX2/U2",
+      "PC-9801BX3/U2",
+      "PC-9801CS2",
+      "PC-9801DA/U2",
+      "PC-9801DS/U2",
+      "PC-9801DX/U2",
+      "PC-9801ES2",
+      "PC-9801EX2",
+      "PC-9801FA/U2",
+      "PC-9801FS/U2",
+      "PC-9801FX/U2",
+      "PC-9801UF",
+      "PC-9801UR",
+      "PC-9801US",
+      "PC-9801UX21",
+      "PC-9821Ae/U2",
+      "PC-9821Af/U9W",
+      "PC-9821An/U2",
+      "PC-9821Ap/U2",
+      "PC-9821Ap2/U2",
+      "PC-9821Ap3/U2",
+      "PC-9821As/U2",
+      "PC-9821As2/U2",
+      "PC-9821As3/U2",
+      "PC-9821Be/U7W",
+      "PC-9821Bp/U7W",
+      "PC-9821Bs/U7W",
+      "PC-9821Cb model 2",
+      "PC-9821Ce model S1",
+      "PC-9821Ce2 model S1",
+      "PC-9821Cf model S3",
+      "PC-9821Cs2 model S2",
+      "PC-9821Cx model S2",
+      "PC-9821Xa/C9W",
+      "PC-9821Xe/U7W",
+      "PC-9821Xf/U1",
+      "PC-9821Xn/U8W",
+      "PC-9821Xp/U8W",
+      "PC-9821Xs/U7W",
+      "PC-9821Xt/C10W"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811005441000",
+      "ma:materialIdentifier": "8811005441000",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

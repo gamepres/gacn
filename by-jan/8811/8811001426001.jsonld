@@ -1,0 +1,168 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811001426001",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "tenshi-tachi no gogo ii minako",
+        "@language": "ja-Latn"
+      },
+      "天使たちの午後Ⅱ 美奈子",
+      {
+        "@value": "テンシ タチ ノ ゴゴ ツー ミナコ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "tenshi tachi no gogo tsū minako",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "天使たちの午後Ⅱ 美奈子",
+    "schema:version": "廉価版",
+    "schema:brand": "ソフボックス (Sofbox)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社双葉社",
+        {
+          "@value": "Kabushiki Gaisha Futaba Sha",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャフタバシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "双葉社"
+    },
+    "schema:price": "3,200円",
+    "schema:productID": "P8G017F",
+    "schema:gamePlatform": "PC-8801mkIISR",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2D"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "3 computer disc cartridges",
+    "ma:materialIdentifier": "8811001426001",
+    "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M861776",
+    "gps:warrantedHardware": [
+      "PC-8801mkIISR",
+      "PC-88VA"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001426001#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "1",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 3,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": false,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001426001#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "2",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 3,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001426001#A-03",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "3",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 3,
+        "gps:diskGroupTotal": 3,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20190131-0050.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2019-01-31",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811001426001",
+      "ma:materialIdentifier": "8811001426001",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

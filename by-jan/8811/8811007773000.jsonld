@@ -1,0 +1,217 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811007773000",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "kuso tokusatsu series ultra sakusen katokutai shutsugeki seyo!",
+        "@language": "ja-Latn"
+      },
+      "空想特撮シリーズ ウルトラ作戦 科特隊出撃せよ！",
+      {
+        "@value": "クウソウ トクサツ シリーズ ウルトラ サクセン カトクタイ シュツゲキ セヨ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "kūsō tokusatsu shirīzu urutora sakusen katokutai shutsugeki seyo",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "空想特撮シリーズ ウルトラ作戦 科特隊出撃せよ！",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "バンプレスト",
+        {
+          "@value": "Banpresto",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "バンプレスト",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "バンプレスト"
+    },
+    "schema:price": "14,800円",
+    "schema:gtin": "4983164735017",
+    "schema:gamePlatform": "PC-9801VM/UM",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2HD"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "7 computer disc cartridges",
+    "ma:materialIdentifier": "8811007773000",
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "システムディスク",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": false,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "シナリオディスク 第1話「科特隊日本支部誕生」",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-03",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "シナリオディスク 第2話「永遠の冬眠」",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 3,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-04",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "シナリオディスク 第3話「闇への招待状」",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 4,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-05",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "シナリオディスク 第4話「遥かなる鐘の音」",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 5,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-06",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "シナリオディスク 第5話「龍伝説を追え！」",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 6,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007773000#A-07",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "シナリオディスク 第6話「首都戒厳令！！」(最終回)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 7,
+        "gps:diskGroupTotal": 7,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20221215-0037.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2022-12-15",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811007773000",
+      "ma:materialIdentifier": "8811007773000",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

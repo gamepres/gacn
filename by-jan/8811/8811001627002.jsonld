@@ -1,0 +1,224 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811001627002",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "mugen no shinzo iii",
+        "@language": "ja-Latn"
+      },
+      "夢幻の心臓Ⅲ",
+      {
+        "@value": "ムゲン ノ シンゾウ スリー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "mugen no shinzō surī",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "夢幻の心臓Ⅲ",
+    "schema:brand": "クリスタルソフト (X'TAL Soft)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "クリスタルソフト株式会社",
+        {
+          "@value": "X'TAL Soft Kabushiki Gaisha",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "クリスタルソフトカブシキガイシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "クリスタルソフト"
+    },
+    "schema:price": "9,700円",
+    "schema:gtin": "4956059101037",
+    "ma:distributionCode": "NFXA17008",
+    "schema:gamePlatform": "PC-8801mkIISR",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2D"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "6 computer disc cartridges",
+    "ma:materialIdentifier": "8811001627002",
+    "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M861804",
+    "gps:warrantedHardware": [
+      "PC-8801FA",
+      "PC-8801FE",
+      "PC-8801FE2",
+      "PC-8801FH",
+      "PC-8801MA",
+      "PC-8801MA2",
+      "PC-8801MC",
+      "PC-8801MH",
+      "PC-8801mkIIFR",
+      "PC-8801mkIIMR",
+      "PC-8801mkIISR",
+      "PC-8801mkIITR",
+      "PC-88VA",
+      "PC-88VA2",
+      "PC-88VA3",
+      "PC-98DO"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001627002#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "オープニングディスク",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 6,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001627002#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ゲームディスク",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 6,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": false,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001627002#A-03",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "A (神聖剣の章)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 3,
+        "gps:diskGroupTotal": 6,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001627002#A-04",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "B (戦士の章(前編))",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 4,
+        "gps:diskGroupTotal": 6,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001627002#A-05",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "C (戦士の章(後編))",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 5,
+        "gps:diskGroupTotal": 6,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001627002#A-06",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "D (心臓の章)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 6,
+        "gps:diskGroupTotal": 6,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20190226-0029.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2019-02-26",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811001627002",
+      "ma:materialIdentifier": "8811001627002",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

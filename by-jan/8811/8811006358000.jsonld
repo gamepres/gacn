@@ -1,0 +1,127 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811006358000",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "record of lodoss war ii goshiku no maryu cd",
+        "@language": "ja-Latn"
+      },
+      "ロードス島戦記Ⅱ 五色の魔竜 CD",
+      {
+        "@value": "ロードストウ センキ ツー ゴショク ノ マリュウ シーディー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "rōdosutō senki tsū goshoku no maryū shīdī",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ロードス島戦記Ⅱ 五色の魔竜 CD",
+    "schema:version": "CD版",
+    "schema:brand": "ハミングバードソフト (Hummingbird Soft)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社エム･エー･シー",
+        {
+          "@value": "Kabushiki Gaisha MAC",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャエムエーシー",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "エム･エー･シー"
+    },
+    "schema:price": "9,800円",
+    "schema:gtin": "4960695172290",
+    "schema:gamePlatform": "PC-9821",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CDROM"
+    },
+    "ma:mediaFormat": "コンパクトディスク 光学ディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811006358000",
+    "gps:warrantedHardware": [
+      "PC-286 STD(286)",
+      "PC-386 STD(386)",
+      "PC-486GF2(486)",
+      "PC-9801UV2",
+      "PC-9801VM2",
+      "PC-9821 model S1"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20210804-0026.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2021-08-04",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811006358000",
+      "ma:materialIdentifier": "8811006358000",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811003053007",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "the fire crystal",
+        "@language": "ja-Latn"
+      },
+      "ザ・ファイヤークリスタル",
+      {
+        "@value": "ザ ファイヤー クリスタル",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "za faiyā kurisutaru",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ザ・ファイヤークリスタル",
+    "schema:version": "ディスク版",
+    "schema:brand": "ビーピーエス (BPS)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "ビーピーエス",
+        {
+          "@value": "BPS",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "ビーピーエス",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ビーピーエス"
+    },
+    "schema:price": "7,800円",
+    "ma:distributionCode": "NEPB12005",
+    "schema:gamePlatform": "PC-8801/mkII",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2D"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811003053007",
+    "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M736058",
+    "gps:warrantedHardware": [
+      "PC-8801"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003053007#A-01",
+        "@type": "gps:PhysicalMedium",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 1,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": true
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20200928-0012.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2020-09-28",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811003053007",
+      "ma:materialIdentifier": "8811003053007",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

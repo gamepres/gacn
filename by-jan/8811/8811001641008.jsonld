@@ -1,0 +1,152 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811001641008",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "syvalion",
+        "@language": "ja-Latn"
+      },
+      "サイバリオン",
+      {
+        "@value": "サイバリオン",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "saibarion",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "サイバリオン",
+    "schema:brand": "シャープ (Sharp)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社シャープ",
+        {
+          "@value": "Kabushiki Gaisha Sharp",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャシャープ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "シャープ"
+    },
+    "schema:price": "8,800円",
+    "schema:gtin": "4974019209968",
+    "schema:gamePlatform": "X68000",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2HD"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "2 computer disc cartridges",
+    "ma:materialIdentifier": "8811001641008",
+    "gps:warrantedHardware": [
+      "FM-7",
+      "FM-NEW7"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001641008#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ゲームディスク A",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 2,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811001641008#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ゲームディスク B",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 2,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20181109-0016.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2018-11-09",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811001641008",
+      "ma:materialIdentifier": "8811001641008",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

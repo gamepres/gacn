@@ -1,0 +1,153 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811004216005",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "ultima v warriors of destiny",
+        "@language": "ja-Latn"
+      },
+      "ウルティマⅤ Warriors of Destiny™",
+      {
+        "@value": "ウルティマ ファイブ ウォリアーズ オブ デスティニー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "urutima faibu woriāzu obu desutinī",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ウルティマⅤ Warriors of Destiny™",
+    "schema:brand": "ポニーキャニオン (Pony Canyon)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社ポニーキャニオン",
+        {
+          "@value": "Kabushiki Gaisha Pony Canyon",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャポニーキャニオン",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ポニーキャニオン"
+    },
+    "schema:price": "9,800円",
+    "schema:gtin": "4988013020993",
+    "schema:productID": "F98A5556",
+    "schema:gamePlatform": "PC-88VA",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2HD"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "2 computer disc cartridges",
+    "ma:materialIdentifier": "8811004216005",
+    "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M862131",
+    "gps:warrantedHardware": [
+      "PC-88VA"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811004216005#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "1 (プログラムDISK)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 2,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811004216005#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "2 (ブリタニアDISK)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 2,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": false,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20190214-0029.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2019-02-14",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811004216005",
+      "ma:materialIdentifier": "8811004216005",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

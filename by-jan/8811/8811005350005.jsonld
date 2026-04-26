@@ -1,0 +1,136 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811005350005",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "emit vol.2 inochigake no tabi",
+        "@language": "ja-Latn"
+      },
+      "エミット Vol.2 命がけの旅",
+      {
+        "@value": "エミット ボリューム ツー イノチガケ ノ タビ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "emitto boryūmu tsū inochigake no tabi",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "エミット Vol.2 命がけの旅",
+    "schema:brand": "光栄 (Koei)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社光栄",
+        {
+          "@value": "Kabushiki Gaisha Koei",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャコウエイ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "光栄"
+    },
+    "schema:price": "8,800円",
+    "schema:gtin": "4988615006012",
+    "schema:gamePlatform": "PC-9821",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CDROM"
+    },
+    "ma:mediaFormat": "コンパクトディスク 光学ディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811005350005",
+    "gps:warrantedHardware": [
+      "PC-9821 model S1",
+      "PC-9821Ae/U2",
+      "PC-9821Af/U9W",
+      "PC-9821An/U2",
+      "PC-9821Ap/U2",
+      "PC-9821Ap2/U2",
+      "PC-9821Ap3/U2",
+      "PC-9821As/U2",
+      "PC-9821As2/U2",
+      "PC-9821As3/U2",
+      "PC-9821Cb model 2",
+      "PC-9821Ce model S1",
+      "PC-9821Ce2 model S1",
+      "PC-9821Cf model S3",
+      "PC-9821Cs2 model S2",
+      "PC-9821Cx model S2"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20211013-0015.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2021-10-13",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811005350005",
+      "ma:materialIdentifier": "8811005350005",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811003997004",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "dios",
+        "@language": "ja-Latn"
+      },
+      "ディオス",
+      {
+        "@value": "ディオス",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "diosu",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ディオス",
+    "schema:version": "通常版",
+    "schema:brand": "ザイン (Sein)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社ザインソフト",
+        {
+          "@value": "Kabushiki Gaisha Zain Soft",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャザインソフト",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ザインソフト"
+    },
+    "schema:price": "9,800円",
+    "schema:gtin": "4988636601432",
+    "schema:gamePlatform": "PC-8801mkIISR",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2D"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "8 computer disc cartridges",
+    "ma:materialIdentifier": "8811003997004",
+    "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M862074",
+    "gps:warrantedHardware": [
+      "PC-8801mkIISR"
+    ],
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "A",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "B",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-03",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "C",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 3,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-04",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "D",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 4,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-05",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "E",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 5,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-06",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "F",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 6,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-07",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "G",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 7,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811003997004#A-08",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "H",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 8,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2D"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": false,
+        "gps:hasDiskLabelScan": true
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20190117-0032.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2019-01-17",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811003997004",
+      "ma:materialIdentifier": "8811003997004",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811000393007",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "dark storm demon crystal iii",
+        "@language": "ja-Latn"
+      },
+      "ダークストーム DEMON CRYSTAL III",
+      {
+        "@value": "ダーク ストーム デーモン クリスタル スリー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "dāku sutōmu dēmon kurisutaru surī",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ダークストーム DEMON CRYSTAL III",
+    "schema:brand": "マイコンソフト (Micom Soft)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社電波新聞社",
+        {
+          "@value": "Kabushiki Gaisha Dempa",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャデンパシンブンシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "電波新聞社"
+    },
+    "schema:price": "5,300円",
+    "schema:gamePlatform": "MZ-1500",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:QuickDisk"
+    },
+    "ma:mediaFormat": "クイックディスク フロッピーディスク",
+    "schema:materialExtent": "2 computer disc cartridges",
+    "ma:materialIdentifier": "8811000393007",
+    "gps:warrantedHardware": [
+      "MZ-1500"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20181124-0013.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2018-11-24",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811000393007",
+      "ma:materialIdentifier": "8811000393007",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

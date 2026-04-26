@@ -1,0 +1,111 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811004941006",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "akai shizuku the legend of heroes iv",
+        "@language": "ja-Latn"
+      },
+      "朱紅い雫 The Legend of Heroes IV",
+      {
+        "@value": "アカイ シズク ザ レジェンド オブ ヒーローズ フォー",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "akai shizuku za rejendo obu hīrōzu fō",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "朱紅い雫 The Legend of Heroes IV",
+    "schema:brand": "ファルコム (Falcom)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "日本ファルコム株式会社",
+        {
+          "@value": "Nihon Falcom Kabushiki Gaisha",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "ニホンファルコムカブシキガイシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "日本ファルコム"
+    },
+    "schema:price": "12,800円",
+    "schema:gtin": "4956027101199",
+    "schema:gamePlatform": "PC-9801UX",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy3_5_2HD"
+    },
+    "ma:mediaFormat": "3.5インチ フロッピーディスク",
+    "schema:materialExtent": "7 computer disc cartridges",
+    "ma:materialIdentifier": "8811004941006",
+    "gps:warrantedHardware": [
+      "PC-386 STD(386)",
+      "PC-486GF2(486)",
+      "PC-9801ES2",
+      "PC-9801NS",
+      "PC-9821 model S1"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811004941006",
+      "ma:materialIdentifier": "8811004941006",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811007771006",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "manji psy yuki",
+        "@language": "ja-Latn"
+      },
+      "卍PSY幽記",
+      {
+        "@value": "マンジ サイ ユウキ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "manji sai yūki",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "卍PSY幽記",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "ピーエスディー",
+        {
+          "@value": "PSD",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "ピーエスディー",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ピーエスディー"
+    },
+    "schema:price": "12,800円",
+    "schema:gtin": "4996029000021",
+    "schema:gamePlatform": "PC-9801VX",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy5_25_2HD"
+    },
+    "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "8 computer disc cartridges",
+    "ma:materialIdentifier": "8811007771006",
+    "schema:hasPart": [
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-01",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(1)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 1,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-02",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(2)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 2,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-03",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(3)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 3,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-04",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(4)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 4,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-05",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(5)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 5,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-06",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(6)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 6,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-07",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(7)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 7,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      },
+      {
+        "@id": "https://www.gamepres.org/catalog/?id=8811007771006#A-08",
+        "@type": "gps:PhysicalMedium",
+        "rdfs:label": "ディスク NO.(8)",
+        "gps:diskGroup": "A",
+        "gps:diskGroupPosition": 8,
+        "gps:diskGroupTotal": 8,
+        "gps:mediaFormat": {
+          "@id": "gps:Floppy5_25_2HD"
+        },
+        "gps:writeProtected": true,
+        "gps:binaryCrossVerified": true,
+        "gps:hasDiskLabelScan": false
+      }
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811007771006",
+      "ma:materialIdentifier": "8811007771006",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

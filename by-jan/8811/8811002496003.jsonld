@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811002496003",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "zan iii ten'un ware ni ari",
+        "@language": "ja-Latn"
+      },
+      "斬™Ⅲ 天運我にあり",
+      {
+        "@value": "ザン スリー テンウン ワレ ニ アリ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "zan surī ten'un ware ni ari",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "斬™Ⅲ 天運我にあり",
+    "schema:brand": "ウルフチーム (Wolf Team)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社ウルフチーム",
+        {
+          "@value": "Kabushiki Gaisha Wolf Team",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャウルフチーム",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ウルフチーム"
+    },
+    "schema:price": "12,800円",
+    "schema:gtin": "4988624950979",
+    "schema:gamePlatform": "PC-9801UX",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy3_5_2HD"
+    },
+    "ma:mediaFormat": "3.5インチ フロッピーディスク",
+    "schema:materialExtent": "4 computer disc cartridges",
+    "ma:materialIdentifier": "8811002496003",
+    "gps:warrantedHardware": [
+      "PC-286 STD(286)",
+      "PC-386 STD(386)",
+      "PC-486GF2(486)",
+      "PC-9801BA/U2",
+      "PC-9801BX/U2",
+      "PC-9801CS2",
+      "PC-9801CV21",
+      "PC-9801DA/U2",
+      "PC-9801DS/U2",
+      "PC-9801DX/U2",
+      "PC-9801FA/U2",
+      "PC-9801FS/U2",
+      "PC-9801FX/U2",
+      "PC-9801US",
+      "PC-9801UX21",
+      "PC-9821 model S1",
+      "PC-9821Ae/U2",
+      "PC-9821Af/U9W",
+      "PC-9821Ap/U2",
+      "PC-9821As/U2",
+      "PC-9821Ce model S1"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20210708-0013.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2021-07-08",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811002496003",
+      "ma:materialIdentifier": "8811002496003",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811002161000",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "wingman 2 kitakura no fukkatsu",
+        "@language": "ja-Latn"
+      },
+      "ウイングマン2 キータクラーの復活",
+      {
+        "@value": "ウイングマン ツー キータクラー ノ フッカツ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "uinguman tsū kītakurā no fukkatsu",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ウイングマン2 キータクラーの復活",
+    "schema:brand": "エニックス (Enix)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社エニックス",
+        {
+          "@value": "Kabushiki Gaisha Enix",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャエニックス",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "エニックス"
+    },
+    "schema:price": "5,800円",
+    "schema:gtin": "4988601001915",
+    "schema:gamePlatform": "MSX",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CartridgeMSX"
+    },
+    "ma:mediaFormat": "ロムカセット ロム",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811002161000",
+    "gps:warrantedHardware": [
+      "ML-8000(MSX)"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20190909-0003.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2019-09-09",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811002161000",
+      "ma:materialIdentifier": "8811002161000",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

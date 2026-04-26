@@ -1,0 +1,123 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811008511007",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "time secret 2 time tunnel",
+        "@language": "ja-Latn"
+      },
+      "タイムシークレット2 タイムトンネル",
+      {
+        "@value": "タイム シークレット ツー タイム トンネル",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "taimu shīkuretto tsū taimu tonneru",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "タイムシークレット2 タイムトンネル",
+    "schema:brand": "ボンドソフト (Bond Soft)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社パスカルツー",
+        {
+          "@value": "Kabushiki Gaisha Pascal II",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャパスカルツー",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "パスカルツー"
+    },
+    "schema:price": "4,300円",
+    "schema:gamePlatform": "PC-6001",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CassetteData"
+    },
+    "ma:mediaFormat": "コンパクトカセット 磁気テープ",
+    "schema:materialExtent": "2 computer disc cartridges",
+    "ma:materialIdentifier": "8811008511007",
+    "gps:warrantedHardware": [
+      "PC-6001mkII",
+      "PC-6001mkIISR",
+      "PC-6601",
+      "PC-6601SR"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20200117-0010.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2020-01-17",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811008511007",
+      "ma:materialIdentifier": "8811008511007",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

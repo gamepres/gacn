@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811008326007",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "tape ascii 85.7",
+        "@language": "ja-Latn"
+      },
+      "テープアスキー 85.7",
+      {
+        "@value": "テープ アスキー ハチジュウゴ テン ナナ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "tēpu asukī hachijūgo ten nana",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "テープアスキー 85.7",
+    "schema:brand": "アスキー (Ascii)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社アスキー",
+        {
+          "@value": "Kabushiki Gaisha Ascii",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャアスキー",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "アスキー"
+    },
+    "schema:price": "3,000円",
+    "schema:gamePlatform": [
+      "FM-7/NEW7"
+    ],
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:CassetteData"
+    },
+    "ma:mediaFormat": "コンパクトカセット 磁気テープ",
+    "schema:materialExtent": "1 computer disc cartridge",
+    "ma:materialIdentifier": "8811008326007",
+    "gps:warrantedHardware": [
+      "FM-7",
+      "FM-77",
+      "MZ-2000",
+      "MZ-2200",
+      "PC-8801",
+      "PC-8801mkII",
+      "PC-8801mkIISR",
+      "PC-9801",
+      "PC-9801E",
+      "PC-9801F",
+      "PC-9801M2",
+      "SMC-777",
+      "SMC-777C",
+      "X1 （パソコンテレビ）",
+      "X1 turbo"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811008326007",
+      "ma:materialIdentifier": "8811008326007",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

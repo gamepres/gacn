@@ -1,0 +1,108 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811006736006",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "tenkyuhai",
+        "@language": "ja-Latn"
+      },
+      "天九牌",
+      {
+        "@value": "テンキュウハイ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "tenkyūhai",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "天九牌",
+    "schema:brand": "ソフトスタジオパンサー (Soft Studio Panther)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社パンサーソフトウェア",
+        {
+          "@value": "Kabushiki Gaisha Panther Software",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャパンサーソフトウェア",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "パンサーソフトウェア"
+    },
+    "schema:price": "6,800円",
+    "schema:gtin": "4988698010159",
+    "schema:gamePlatform": "MSX2",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy3_5_2DD"
+    },
+    "ma:mediaFormat": "3.5インチ フロッピーディスク",
+    "schema:materialExtent": "2 computer disc cartridges",
+    "ma:materialIdentifier": "8811006736006",
+    "gps:warrantedHardware": [
+      "FS-A1FX(MSX2+)",
+      "HX-23(MSX2)"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811006736006",
+      "ma:materialIdentifier": "8811006736006",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}

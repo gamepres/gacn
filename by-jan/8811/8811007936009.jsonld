@@ -1,0 +1,123 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://www.gamepres.org/catalog/?id=8811007936009",
+    "@type": [
+      "gps:PhysicalPackage",
+      "class:GamePackage",
+      "schema:VideoGame"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "miwaku no chosho",
+        "@language": "ja-Latn"
+      },
+      "魅惑の調書",
+      {
+        "@value": "ミワク ノ チョウショ",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "miwaku no chōsho",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "魅惑の調書",
+    "schema:brand": "ブラックパッケージ (Black Package)",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "ブラックパッケージ",
+        {
+          "@value": "Black Package",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "ブラックパッケージ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "ブラックパッケージ"
+    },
+    "schema:price": "7,800円",
+    "schema:gtin": "4935066103272",
+    "schema:gamePlatform": "PC-9801UV",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "schema:genre": "ゲームパッケージ",
+    "gps:mediaFormat": {
+      "@id": "gps:Floppy3_5_2HD"
+    },
+    "ma:mediaFormat": "3.5インチ フロッピーディスク",
+    "schema:materialExtent": "4 computer disc cartridges",
+    "ma:materialIdentifier": "8811007936009",
+    "gps:warrantedHardware": [
+      "PC-9801NOTE",
+      "PC-9801UX21",
+      "PC-9821 model S1"
+    ],
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20210819-0002.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2021-08-19",
+      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      },
+      "schema:license": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8811007936009",
+      "ma:materialIdentifier": "8811007936009",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:genre": "責任主体",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    }
+  }
+}
