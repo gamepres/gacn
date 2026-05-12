@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811008581000",
+    "@id": "https://gacn.jp/8811008581000",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -51,23 +51,27 @@
       ],
       "schema:name": "ハル研究所"
     },
-    "schema:price": "4,800円",
-    "schema:gamePlatform": "PC-8801mkIISR",
+    "schema:price": "4800",
+    "schema:priceCurrency": "JPY",
+    "schema:gamePlatform": {
+      "@id": "gps:PC8801mkIISR"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy5_25_2D"
     },
     "ma:mediaFormat": "5.25インチ フロッピーディスク",
     "schema:materialExtent": "1 computer disc cartridge",
     "ma:materialIdentifier": "8811008581000",
+    "schema:datePublished": "1984",
+    "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
       "PC-8801mkIISR"
     ],
     "schema:hasPart": [
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811008581000#A-01",
+        "@id": "https://gacn.jp/8811008581000#A-01",
         "@type": "gps:PhysicalMedium",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -86,17 +90,34 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:image": {
       "@type": "schema:ImageObject",
       "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20220822-0041.webp",
       "schema:encodingFormat": "image/webp",
       "schema:dateCreated": "2022-08-22",
-      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "cc:useGuidelines": {
-        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "HAL Laboratory",
+        "schema:legalName": [
+          "株式会社ハル研究所",
+          {
+            "@value": "Kabushiki Gaisha HAL Laboratory",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャハルケンキュウショ",
+            "@language": "ja-Hrkt"
+          }
+        ]
       },
+      "schema:copyrightYear": 1984,
+      "schema:copyrightNotice": "© 1984 HAL Laboratory",
+      "dcterms:rights": "© 1984 HAL Laboratory. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
       "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
         "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
       }
     },
@@ -125,7 +146,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

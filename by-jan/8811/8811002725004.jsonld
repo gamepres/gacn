@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811002725004",
+    "@id": "https://gacn.jp/8811002725004",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -51,11 +51,13 @@
       ],
       "schema:name": "システムソフト福岡"
     },
-    "schema:price": "14,800円",
-    "schema:gamePlatform": "PC-8001",
+    "schema:price": "14800",
+    "schema:priceCurrency": "JPY",
+    "schema:gamePlatform": {
+      "@id": "gps:PC8001"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy5_25_2D"
     },
@@ -63,12 +65,14 @@
     "schema:materialExtent": "3 computer disc cartridges",
     "ma:materialIdentifier": "8811002725004",
     "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M736511",
+    "schema:datePublished": "1983",
+    "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
       "PC-8801"
     ],
     "schema:hasPart": [
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811002725004#A-01",
+        "@id": "https://gacn.jp/8811002725004#A-01",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "プログラム",
         "gps:diskGroup": "A",
@@ -82,7 +86,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811002725004#A-02",
+        "@id": "https://gacn.jp/8811002725004#A-02",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "データ (1)",
         "gps:diskGroup": "A",
@@ -96,7 +100,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811002725004#A-03",
+        "@id": "https://gacn.jp/8811002725004#A-03",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "データ (2)",
         "gps:diskGroup": "A",
@@ -116,6 +120,7 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:provider": {
       "@type": "class:Supplement",
       "schema:url": "https://gacn.jp/8811002725004",
@@ -141,7 +146,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

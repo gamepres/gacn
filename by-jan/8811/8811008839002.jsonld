@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811008839002",
+    "@id": "https://gacn.jp/8811008839002",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -52,19 +52,36 @@
       "schema:name": "アスキー"
     },
     "schema:gamePlatform": [
-      "FM-8 (Micro 8)",
-      "MSX",
-      "MZ-2000/2200",
-      "PC-6001",
-      "PC-8001",
-      "PC-8801/mkII",
-      "PC-9801",
-      "SMC-70",
-      "X1turbo"
+      {
+        "@id": "gps:FMMicro8"
+      },
+      {
+        "@id": "gps:MSX"
+      },
+      {
+        "@id": "gps:MZ2000"
+      },
+      {
+        "@id": "gps:PC6001"
+      },
+      {
+        "@id": "gps:PC8001"
+      },
+      {
+        "@id": "gps:PC8801"
+      },
+      {
+        "@id": "gps:PC9801"
+      },
+      {
+        "@id": "gps:SMC70"
+      },
+      {
+        "@id": "gps:X1Turbo"
+      }
     ],
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:CassetteData"
     },
@@ -81,6 +98,7 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:provider": {
       "@type": "class:Supplement",
       "schema:url": "https://gacn.jp/8811008839002",
@@ -106,7 +124,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

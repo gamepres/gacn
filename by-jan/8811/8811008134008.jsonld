@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811008134008",
+    "@id": "https://gacn.jp/8811008134008",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -51,12 +51,14 @@
       ],
       "schema:name": "エー･アイ･ソフト"
     },
-    "schema:price": "14,800円",
+    "schema:price": "14800",
+    "schema:priceCurrency": "JPY",
     "schema:gtin": "4988617112636",
-    "schema:gamePlatform": "PC-9801VX",
+    "schema:gamePlatform": {
+      "@id": "gps:PC9801VX"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy5_25_2HD"
     },
@@ -73,6 +75,7 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:provider": {
       "@type": "class:Supplement",
       "schema:url": "https://gacn.jp/8811008134008",
@@ -98,7 +101,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

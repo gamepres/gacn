@@ -1,5 +1,5 @@
 {
-  "generated": "2026-04-24T16:16:52Z",
+  "generated": "2026-05-12T12:24:55Z",
   "source_index": "https://www.gamepres.org/catalog-index/",
   "rdf_endpoint": "https://gacn.jp/rdf/{jan}",
   "index_total": 6564,
@@ -8,5 +8,5 @@
   "failed": 0,
   "failed_details": {},
   "bundle_records": 6564,
-  "bundle_size_bytes": 28949139
+  "bundle_size_bytes": 35430765
 }

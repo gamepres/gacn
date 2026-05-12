@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811000418007",
+    "@id": "https://gacn.jp/8811000418007",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -51,13 +51,15 @@
       ],
       "schema:name": "エニックス"
     },
-    "schema:price": "8,800円",
+    "schema:price": "8800",
+    "schema:priceCurrency": "JPY",
     "schema:gtin": "4988601002585",
     "schema:productID": "EG258",
-    "schema:gamePlatform": "PC-8801mkIISR",
+    "schema:gamePlatform": {
+      "@id": "gps:PC8801mkIISR"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy5_25_2D"
     },
@@ -65,6 +67,8 @@
     "schema:materialExtent": "6 computer disc cartridges",
     "ma:materialIdentifier": "8811000418007",
     "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M861567",
+    "schema:datePublished": "1991",
+    "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
       "PC-8801FA",
       "PC-8801FE",
@@ -81,12 +85,16 @@
       "PC-88VA",
       "PC-88VA2",
       "PC-88VA3",
-      "PC-98DO",
-      "PC-98DO+"
+      {
+        "@id": "gps:PC98DO"
+      },
+      {
+        "@id": "gps:PC98DOPlus"
+      }
     ],
     "schema:hasPart": [
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811000418007#A-01",
+        "@id": "https://gacn.jp/8811000418007#A-01",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "1(灰)",
         "gps:diskGroup": "A",
@@ -100,7 +108,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811000418007#A-02",
+        "@id": "https://gacn.jp/8811000418007#A-02",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "2 (緑)",
         "gps:diskGroup": "A",
@@ -114,7 +122,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811000418007#A-03",
+        "@id": "https://gacn.jp/8811000418007#A-03",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "3 (赤)",
         "gps:diskGroup": "A",
@@ -128,7 +136,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811000418007#A-04",
+        "@id": "https://gacn.jp/8811000418007#A-04",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "4 (青)",
         "gps:diskGroup": "A",
@@ -142,7 +150,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811000418007#A-05",
+        "@id": "https://gacn.jp/8811000418007#A-05",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "5 (紫)",
         "gps:diskGroup": "A",
@@ -156,7 +164,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811000418007#A-06",
+        "@id": "https://gacn.jp/8811000418007#A-06",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "6 (黄)",
         "gps:diskGroup": "A",
@@ -176,17 +184,34 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:image": {
       "@type": "schema:ImageObject",
       "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20190130-0002.webp",
       "schema:encodingFormat": "image/webp",
       "schema:dateCreated": "2019-01-30",
-      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "cc:useGuidelines": {
-        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Enix",
+        "schema:legalName": [
+          "株式会社エニックス",
+          {
+            "@value": "Kabushiki Gaisha Enix",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャエニックス",
+            "@language": "ja-Hrkt"
+          }
+        ]
       },
+      "schema:copyrightYear": 1991,
+      "schema:copyrightNotice": "© 1991 Enix",
+      "dcterms:rights": "© 1991 Enix. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
       "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
         "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
       }
     },
@@ -215,7 +240,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

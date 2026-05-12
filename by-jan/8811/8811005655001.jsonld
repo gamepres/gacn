@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811005655001",
+    "@id": "https://gacn.jp/8811005655001",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -51,17 +51,21 @@
       ],
       "schema:name": "システムソフト"
     },
-    "schema:price": "9,800円",
-    "schema:gamePlatform": "PC-9801M",
+    "schema:price": "9800",
+    "schema:priceCurrency": "JPY",
+    "schema:gamePlatform": {
+      "@id": "gps:PC9801M"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy5_25_2HD"
     },
     "ma:mediaFormat": "5.25インチ フロッピーディスク",
     "schema:materialExtent": "2 computer disc cartridges",
     "ma:materialIdentifier": "8811005655001",
+    "schema:datePublished": "1989",
+    "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
       "PC-9801M2",
       "PC-9801RA2",
@@ -70,7 +74,7 @@
     ],
     "schema:hasPart": [
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811005655001#A-01",
+        "@id": "https://gacn.jp/8811005655001#A-01",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "プログラムディスク",
         "gps:diskGroup": "A",
@@ -84,7 +88,7 @@
         "gps:hasDiskLabelScan": false
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811005655001#A-02",
+        "@id": "https://gacn.jp/8811005655001#A-02",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "サンプルデータディスク",
         "gps:diskGroup": "A",
@@ -104,17 +108,34 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:image": {
       "@type": "schema:ImageObject",
       "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20221202-0015.webp",
       "schema:encodingFormat": "image/webp",
       "schema:dateCreated": "2022-12-02",
-      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "cc:useGuidelines": {
-        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "System Soft",
+        "schema:legalName": [
+          "株式会社システムソフト",
+          {
+            "@value": "Kabushiki Gaisha System Soft",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャシステムソフト",
+            "@language": "ja-Hrkt"
+          }
+        ]
       },
+      "schema:copyrightYear": 1989,
+      "schema:copyrightNotice": "© 1989 System Soft",
+      "dcterms:rights": "© 1989 System Soft. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
       "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
         "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
       }
     },
@@ -143,7 +164,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

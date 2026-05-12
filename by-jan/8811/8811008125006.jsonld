@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811008125006",
+    "@id": "https://gacn.jp/8811008125006",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -51,11 +51,13 @@
       ],
       "schema:name": "アンプルソフトウェア"
     },
-    "schema:price": "8,800円",
-    "schema:gamePlatform": "PC-8801/mkII",
+    "schema:price": "8800",
+    "schema:priceCurrency": "JPY",
+    "schema:gamePlatform": {
+      "@id": "gps:PC8801"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy5_25_2D"
     },
@@ -68,7 +70,7 @@
     ],
     "schema:hasPart": [
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811008125006#A-01",
+        "@id": "https://gacn.jp/8811008125006#A-01",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "(会社編)",
         "gps:diskGroup": "A",
@@ -82,7 +84,7 @@
         "gps:hasDiskLabelScan": true
       },
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811008125006#A-02",
+        "@id": "https://gacn.jp/8811008125006#A-02",
         "@type": "gps:PhysicalMedium",
         "rdfs:label": "(個人編)",
         "gps:diskGroup": "A",
@@ -102,6 +104,7 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:provider": {
       "@type": "class:Supplement",
       "schema:url": "https://gacn.jp/8811008125006",
@@ -127,7 +130,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }

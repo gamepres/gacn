@@ -10,7 +10,7 @@
     "cc": "http://creativecommons.org/ns#"
   },
   "@graph": {
-    "@id": "https://www.gamepres.org/catalog/?id=8811008097006",
+    "@id": "https://gacn.jp/8811008097006",
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
@@ -50,11 +50,13 @@
       ],
       "schema:name": "九十九電機"
     },
-    "schema:price": "9,800円",
-    "schema:gamePlatform": "FM-77",
+    "schema:price": "9800",
+    "schema:priceCurrency": "JPY",
+    "schema:gamePlatform": {
+      "@id": "gps:FM77"
+    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
-    "schema:genre": "ゲームパッケージ",
     "gps:mediaFormat": {
       "@id": "gps:Floppy3_5_2D"
     },
@@ -63,7 +65,7 @@
     "ma:materialIdentifier": "8811008097006",
     "schema:hasPart": [
       {
-        "@id": "https://www.gamepres.org/catalog/?id=8811008097006#A-01",
+        "@id": "https://gacn.jp/8811008097006#A-01",
         "@type": "gps:PhysicalMedium",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -82,17 +84,33 @@
     "schema:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying digital content (game software) remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
     "schema:image": {
       "@type": "schema:ImageObject",
       "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20181207-0036.webp",
       "schema:encodingFormat": "image/webp",
       "schema:dateCreated": "2018-12-07",
-      "dcterms:rights": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "schema:copyrightNotice": "© respective rightsholder; displayed under Article 47-5 of the Japanese Copyright Act",
-      "cc:useGuidelines": {
-        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Tsukumo Denki",
+        "schema:legalName": [
+          "九十九電機株式会社",
+          {
+            "@value": "Tsukumo Denki Kabushiki Gaisha",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "ツクモデンキカブシキガイシャ",
+            "@language": "ja-Hrkt"
+          }
+        ]
       },
+      "schema:copyrightNotice": "© Tsukumo Denki",
+      "dcterms:rights": "© Tsukumo Denki. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
       "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
         "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
       }
     },
@@ -121,7 +139,6 @@
         ],
         "schema:alternateName": "GPS",
         "rdfs:label": "特定非営利活動法人ゲーム保存協会",
-        "schema:genre": "責任主体",
         "schema:additionalType": {
           "@id": "class:CO"
         }
