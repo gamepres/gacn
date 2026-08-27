@@ -53,6 +53,8 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TFM006",
+    "ma:distributionCode": "FUTJ11006",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

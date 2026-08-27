@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "あぶないてんぐ伝説",
-    "schema:version": "VA/X68000兼用版",
     "schema:brand": "アリスソフト (Alice Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814004467002",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "card hero kiwameruze!! guide book",
+        "@language": "ja-Latn"
+      },
+      "カードヒーロー キワメるぜ！！ ガイドブック",
+      {
+        "@value": "カード ヒーロー キワメルゼ ガイド ブック",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "kādo hīrō kiwameruze gaido bukku",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "カードヒーロー キワメるぜ！！ ガイドブック",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社エンターブレイン",
+        {
+          "@value": "Kabushiki Gaisha Enterbrain",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャエンターブレイン",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "エンターブレイン"
+    },
+    "schema:price": "850",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814004467002",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814004467002",
+      "ma:materialIdentifier": "8814004467002",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "2000-04-29",
+    "schema:isbn": "4757700210"
+  }
+}

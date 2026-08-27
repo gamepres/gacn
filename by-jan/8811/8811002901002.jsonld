@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ハイドライド・Ⅱ",
-    "schema:version": "MZ-2000版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,8 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988604040683",
+    "schema:productID": "TED068",
+    "ma:distributionCode": "SHTR18001",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SIRH16001",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "3-D Golf Simulation",
-    "schema:version": "テープ・mkII版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

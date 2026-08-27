@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ハイドライド",
-    "schema:version": "テープ・MSX2版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

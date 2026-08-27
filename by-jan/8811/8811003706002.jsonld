@@ -53,6 +53,7 @@
     },
     "schema:price": "4300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "C411",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

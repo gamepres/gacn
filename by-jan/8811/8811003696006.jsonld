@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "プラズマ ライン",
-    "schema:version": "テープ版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TX1017",
+    "ma:distributionCode": "SITJ16017",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

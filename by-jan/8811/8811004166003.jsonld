@@ -54,6 +54,7 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988002025497",
+    "schema:productID": "X5013",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

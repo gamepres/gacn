@@ -60,6 +60,7 @@
       "@id": "gps:Floppy5_25_2HD"
     },
     "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
     "ma:materialIdentifier": "8811004899000",
     "gps:warrantedHardware": [
       "PC-9801M2",

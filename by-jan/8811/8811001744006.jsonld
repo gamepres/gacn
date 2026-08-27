@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミステリーハウスⅠ",
-    "schema:version": "MZ-80B版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "5200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "P110",
+    "ma:distributionCode": "SHMR14001",
     "schema:gamePlatform": {
       "@id": "gps:MZ80B"
     },

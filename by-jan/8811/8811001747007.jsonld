@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "忍者くん",
-    "schema:version": "テープ版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

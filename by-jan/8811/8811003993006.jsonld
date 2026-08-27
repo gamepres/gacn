@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミスターロボット and His Robot Factory",
-    "schema:version": "テープ版",
     "schema:brand": "コンプティーク (Comptiq)",
     "schema:publisher": {
       "@type": "schema:Organization",

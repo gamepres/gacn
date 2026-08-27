@@ -53,6 +53,7 @@
     },
     "schema:price": "8800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUAD13047",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

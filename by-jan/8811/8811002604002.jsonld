@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "王家の谷 エルギーザの封印",
-    "schema:version": "MSX2版",
     "schema:brand": "コナミ (Konami)",
     "schema:publisher": {
       "@type": "schema:Organization",

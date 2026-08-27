@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザナドゥ",
-    "schema:version": "77・初版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

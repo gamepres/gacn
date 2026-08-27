@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ふしぎな宇宙ひとり旅",
-    "schema:version": "廉価版、マルチ",
+    "schema:version": "廉価版",
     "schema:brand": "スタークラフト (Starcraft)",
     "schema:publisher": {
       "@type": "schema:Organization",

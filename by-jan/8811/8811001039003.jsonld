@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ハイドライド",
-    "schema:version": "ディスク版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TED46",
+    "ma:distributionCode": "SITR16006",
     "schema:gamePlatform": {
       "@id": "gps:X1Turbo"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "PA037",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "the ancient ART of WAR",
-    "schema:version": "VA専用版",
     "schema:brand": "ブロダーバンドジャパン (Broderbund Japan)",
     "schema:publisher": {
       "@type": "schema:Organization",

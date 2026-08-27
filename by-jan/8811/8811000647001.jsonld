@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "デゼニワールド",
-    "schema:version": "77版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,8 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988607102166",
+    "schema:productID": "P41014",
+    "ma:distributionCode": "FUHI13103",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "10000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "W3610",
     "schema:gamePlatform": {
       "@id": "gps:MZ80B"
     },

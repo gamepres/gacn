@@ -53,6 +53,7 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "P201",
     "schema:gamePlatform": {
       "@id": "gps:MZ80B"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "テグザー",
-    "schema:version": "8001SR版",
     "schema:brand": "ゲームアーツ (Game Arts)",
     "schema:publisher": {
       "@type": "schema:Organization",

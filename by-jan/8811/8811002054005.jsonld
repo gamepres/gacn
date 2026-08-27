@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドリーム プログラム システム",
-    "schema:version": "マルチ",
     "schema:brand": "アリスソフト (Alice Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

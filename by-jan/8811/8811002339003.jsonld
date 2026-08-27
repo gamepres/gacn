@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Galactic Wars 1",
-    "schema:version": "初版・ディスク版",
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [

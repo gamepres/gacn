@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "プラズマ ライン",
-    "schema:version": "ディスク版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

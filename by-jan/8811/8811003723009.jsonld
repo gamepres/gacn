@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ゴルフ狂",
-    "schema:version": "テープ・旧版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LA2002",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "リグラス 魂の回帰",
-    "schema:version": "ディスク版",
     "schema:brand": "ランダムハウス (Random House)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SIRH26001",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "MF205008",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

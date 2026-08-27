@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "蒼き狼と白き牝鹿",
-    "schema:version": "テープ版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUKN13045",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

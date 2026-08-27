@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドラゴンクエストⅡ 悪霊の神々",
-    "schema:version": "MSX版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

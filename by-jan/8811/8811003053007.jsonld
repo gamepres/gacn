@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・ファイヤークリスタル",
-    "schema:version": "ディスク版",
     "schema:brand": "ビーピーエス (BPS)",
     "schema:publisher": {
       "@type": "schema:Organization",

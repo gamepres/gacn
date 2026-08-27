@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・ファイヤークリスタル",
-    "schema:version": "テープ版",
     "schema:brand": "ビーピーエス (BPS)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUBP13004",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

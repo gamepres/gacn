@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サラダの国のトマト姫",
-    "schema:version": "ディスク版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

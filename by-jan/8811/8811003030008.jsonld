@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "任天堂のゴルフ",
-    "schema:version": "テープ版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "AT1015",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

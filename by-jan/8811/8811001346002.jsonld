@@ -53,6 +53,7 @@
     },
     "schema:price": "3000",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUTH11012",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

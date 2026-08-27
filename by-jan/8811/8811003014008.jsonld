@@ -53,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WB2009",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドラゴンクエスト",
-    "schema:version": "MSX2版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

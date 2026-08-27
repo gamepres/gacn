@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814005008006",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "sakura wars gb 2 thunderbolt sakusen complete file",
+        "@language": "ja-Latn"
+      },
+      "サクラ大戦GB2 サンダーボルト作戦 コンプリートファイル",
+      {
+        "@value": "サクラタイセン ジービー ツー サンダーボルト サクセン コンプリート ファイル",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "sakurataisen jībī tsū sandāboruto sakusen konpurīto fairu",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "サクラ大戦GB2 サンダーボルト作戦 コンプリートファイル",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社メディアファクトリー",
+        {
+          "@value": "Kabushiki Gaisha Media Factory",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャメディアファクトリー",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "メディアファクトリー"
+    },
+    "schema:price": "1200",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814005008006",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814005008006",
+      "ma:materialIdentifier": "8814005008006",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "2001-12-08",
+    "schema:isbn": "4840103984"
+  }
+}

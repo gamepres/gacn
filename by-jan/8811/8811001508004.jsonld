@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スーパーホロスコープ漢字版",
-    "schema:version": "77版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

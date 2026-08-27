@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "今夜も朝までPowerfulまぁじゃん2",
-    "schema:version": "旧",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,8 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988605000167",
+    "schema:productID": "S14G1120P12",
+    "ma:distributionCode": "SJDF13001",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

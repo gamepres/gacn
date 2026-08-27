@@ -53,6 +53,7 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "X001",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

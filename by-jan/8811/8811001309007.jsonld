@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミステリーハウスⅠ",
-    "schema:version": "MZ-2000版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "5200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "P200",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

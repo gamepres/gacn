@@ -53,6 +53,7 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SIMS15007",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

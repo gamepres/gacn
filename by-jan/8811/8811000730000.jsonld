@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザナドゥ",
-    "schema:version": "88版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "アルバトロス 拡張コース ワールドコース",
-    "schema:version": "7版",
     "schema:brand": "テレネット (Telenet)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ボコスカウォーズ",
-    "schema:version": "テープ版",
     "schema:brand": "アスキー (Ascii)",
     "schema:publisher": {
       "@type": "schema:Organization",

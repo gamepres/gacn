@@ -53,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUMS13005",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

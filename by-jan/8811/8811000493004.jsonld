@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "夢幻の心臓",
-    "schema:version": "ディスク版",
     "schema:brand": "クリスタルソフト (X'TAL Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

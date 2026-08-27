@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "カレイジアス ペルセウス",
-    "schema:version": "ディスク版",
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [

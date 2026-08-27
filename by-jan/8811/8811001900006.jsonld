@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ソーサリアン",
-    "schema:version": "バーコード無し",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

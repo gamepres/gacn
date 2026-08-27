@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "カムイの剣",
-    "schema:version": "テープ版",
     "schema:brand": "コンプティーク (Comptiq)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ゼビウス",
-    "schema:version": "通常版",
     "schema:brand": "マイコンソフト (Micom Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3203131000",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

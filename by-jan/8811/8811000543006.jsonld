@@ -54,6 +54,7 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988608723537",
+    "ma:distributionCode": "SIMR16020",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

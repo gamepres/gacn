@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・ブラックオニキス",
-    "schema:version": "初版",
     "schema:brand": "ビーピーエス (BPS)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUBP13001",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3287",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "テトリス",
-    "schema:version": "新",
+    "schema:version": "新版",
     "schema:brand": "ビーピーエス (BPS)",
     "schema:publisher": {
       "@type": "schema:Organization",

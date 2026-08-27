@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "道化師殺人事件",
-    "schema:version": "初版",
     "schema:brand": "シンキングラビット (Thinking Rabbit)",
     "schema:publisher": {
       "@type": "schema:Organization",

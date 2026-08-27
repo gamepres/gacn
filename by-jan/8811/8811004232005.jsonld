@@ -53,6 +53,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LA5801",
+    "ma:distributionCode": "FUAR13001",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

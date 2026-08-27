@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミッドウェイ海戦",
-    "schema:version": "MZ-2000版",
     "schema:brand": "シーエスジー (CSG)",
     "schema:publisher": {
       "@type": "schema:Organization",

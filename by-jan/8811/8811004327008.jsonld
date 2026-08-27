@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ギャラクシアン",
-    "schema:version": "ディスク版",
     "schema:brand": "マイコンソフト (Micom Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

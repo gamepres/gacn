@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "マカダム 二人愛戯",
-    "schema:version": "ディスク版",
     "schema:brand": "マカダミア (Macadamia)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S06G9111L1",
+    "ma:distributionCode": "SIMV26002",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

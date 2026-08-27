@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Painful Man",
-    "schema:version": "旧版",
     "schema:brand": "ザットソフト (ZAT Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "ZG003",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "最強麻雀 始皇帝",
-    "schema:version": "ディスク版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S06G9114P1",
+    "ma:distributionCode": "SIDF16061",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

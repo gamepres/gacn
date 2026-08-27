@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "コナミのハイパーオリンピック '84 1️⃣",
-    "schema:version": "ディスク版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -54,6 +54,7 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988013003095",
+    "schema:productID": "M68M5095",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

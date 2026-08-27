@@ -53,6 +53,8 @@
     },
     "schema:price": "4200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "11840",
+    "ma:distributionCode": "FUUP13002",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

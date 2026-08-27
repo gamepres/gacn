@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ワールドゴルフ",
-    "schema:version": "テープ・旧版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

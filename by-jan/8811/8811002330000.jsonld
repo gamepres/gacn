@@ -53,6 +53,7 @@
     },
     "schema:price": "5000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "101F",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

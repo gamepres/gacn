@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "野球狂",
-    "schema:version": "ディスク・66版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

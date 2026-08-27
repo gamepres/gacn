@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ロード・ランナー",
-    "schema:version": "8001mkII版",
     "schema:brand": "システムソフト (System Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

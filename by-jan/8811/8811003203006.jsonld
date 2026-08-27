@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "は～りぃふぉっくす 雪の魔王 編",
-    "schema:version": "ロム版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

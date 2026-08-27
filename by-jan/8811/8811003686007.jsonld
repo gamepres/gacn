@@ -53,6 +53,8 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TX1012",
+    "ma:distributionCode": "SITJ16012",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

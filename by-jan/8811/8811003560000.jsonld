@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "パラノイア200X",
-    "schema:version": "MZ-80B版",
     "schema:brand": "クリスタルソフト (X'TAL Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

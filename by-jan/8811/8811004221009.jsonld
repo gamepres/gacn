@@ -53,6 +53,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "MG50",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

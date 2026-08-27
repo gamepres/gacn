@@ -53,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S06G9116P1",
+    "ma:distributionCode": "SIDF16063",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

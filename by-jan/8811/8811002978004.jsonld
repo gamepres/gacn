@@ -53,6 +53,7 @@
     },
     "schema:price": "7500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "NHS59",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

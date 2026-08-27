@@ -53,6 +53,7 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "K33M5028",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ウィザードリィ シナリオ #1 PROVING GROUNDS OF THE MAD OVERLORD",
-    "schema:version": "旧版",
     "schema:brand": "サーテック (Sir-Tech)",
     "schema:publisher": {
       "@type": "schema:Organization",

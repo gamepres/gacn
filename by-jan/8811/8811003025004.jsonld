@@ -53,6 +53,7 @@
     },
     "schema:price": "3600",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XC2010",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

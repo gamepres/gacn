@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814004681002",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "pocket monsters kin gin story koryaku book",
+        "@language": "ja-Latn"
+      },
+      "ポケットモンスター金・銀 ストーリー攻略BOOK",
+      {
+        "@value": "ポケット モンスター キン ギン ストーリー コウリャク ブック",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "poketto monsutā kin gin sutōrī kōryaku bukku",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ポケットモンスター金・銀 ストーリー攻略BOOK",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社学習研究社",
+        {
+          "@value": "Kabushiki Gaisha Gakken",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャガクシュウケンキュウシャ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "学習研究社"
+    },
+    "schema:price": "800",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814004681002",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20241110-0070.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2024-11-10",
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Gakken",
+        "schema:legalName": [
+          "株式会社学習研究社",
+          {
+            "@value": "Kabushiki Gaisha Gakken",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャガクシュウケンキュウシャ",
+            "@language": "ja-Hrkt"
+          }
+        ]
+      },
+      "schema:copyrightYear": 2000,
+      "schema:copyrightNotice": "© 2000 Gakken",
+      "dcterms:rights": "© 2000 Gakken. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814004681002",
+      "ma:materialIdentifier": "8814004681002",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "2000-02-20",
+    "schema:isbn": "405602135X"
+  }
+}

@@ -1,12 +1,16 @@
 {
-  "generated": "2026-05-12T12:24:55Z",
+  "generated": "2026-08-27T06:07:46Z",
+  "fetcher_version": "2.1",
   "source_index": "https://www.gamepres.org/catalog-index/",
   "rdf_endpoint": "https://gacn.jp/rdf/{jan}",
-  "index_total": 6564,
-  "fetched_this_run": 6564,
+  "index_total": 9608,
+  "fetched_this_run": 9608,
   "skipped_existing": 0,
   "failed": 0,
   "failed_details": {},
-  "bundle_records": 6564,
-  "bundle_size_bytes": 35430765
+  "bundle_records": 9608,
+  "records_games": 6564,
+  "records_print": 3044,
+  "context_mismatches": 0,
+  "bundle_size_bytes": 49565141
 }

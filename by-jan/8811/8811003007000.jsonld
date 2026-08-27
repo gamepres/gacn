@@ -54,6 +54,7 @@
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988607102548",
+    "schema:productID": "AT1032",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

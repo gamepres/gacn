@@ -53,6 +53,7 @@
     },
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SJMR12001",
     "schema:gamePlatform": {
       "@id": "gps:MZ2500"
     },

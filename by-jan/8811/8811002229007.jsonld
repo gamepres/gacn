@@ -53,6 +53,8 @@
     },
     "schema:price": "3200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "QA2004",
+    "ma:distributionCode": "SIHI15012",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

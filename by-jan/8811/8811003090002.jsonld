@@ -53,6 +53,7 @@
     },
     "schema:price": "3400",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "K523",
     "schema:gamePlatform": {
       "@id": "gps:PC8001"
     },

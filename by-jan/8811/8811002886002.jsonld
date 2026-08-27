@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スターアーサー伝説Ⅱ 暗黒星雲",
-    "schema:version": "ディスク・5インチ版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

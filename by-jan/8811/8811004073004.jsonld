@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "3-Dゴルフシミュレーション",
-    "schema:version": "8版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

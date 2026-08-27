@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "水滸伝 天命の誓い",
-    "schema:version": "VA・通常版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ア・ク・シ・オ・ム",
-    "schema:version": "ディスク版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

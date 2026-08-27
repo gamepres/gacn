@@ -53,6 +53,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S9G3095",
+    "ma:distributionCode": "SIDF18002",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

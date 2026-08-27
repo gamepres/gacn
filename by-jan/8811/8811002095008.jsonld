@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "リンダリンダ",
-    "schema:version": "8001mkII版",
     "schema:brand": "ツクモオリジナル (Tsukumo Original)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サークⅡ Rising of The Redmoon",
-    "schema:version": "VA/98兼用版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

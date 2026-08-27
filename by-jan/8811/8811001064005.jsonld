@@ -54,6 +54,7 @@
     "schema:price": "8800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988708014689",
+    "ma:distributionCode": "SJDW23009",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

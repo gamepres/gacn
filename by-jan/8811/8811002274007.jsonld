@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "爆弾男",
-    "schema:version": "MZ-700版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "QA1016",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

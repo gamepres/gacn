@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "アイス・ブロック",
-    "schema:version": "テープ版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",

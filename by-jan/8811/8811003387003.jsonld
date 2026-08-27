@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "アルバトロス 拡張コース エキスパートコース",
-    "schema:version": "77版",
     "schema:brand": "テレネット (Telenet)",
     "schema:publisher": {
       "@type": "schema:Organization",

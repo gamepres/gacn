@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ジャン狂",
-    "schema:version": "MZ-2200版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WB2001",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

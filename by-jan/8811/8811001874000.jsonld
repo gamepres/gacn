@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "グロブダー",
-    "schema:version": "turbo版",
     "schema:brand": "マイコンソフト (Micom Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -53,6 +53,7 @@
     },
     "schema:price": "2800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "NEKN12045",
     "schema:gamePlatform": {
       "@id": "gps:PC8801"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "コナミのハイパーオリンピック '84 2️⃣",
-    "schema:version": "テープ版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S06G0107P1",
+    "ma:distributionCode": "SIDF16054",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

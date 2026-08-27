@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Rock'n Roller",
-    "schema:version": "ディスク版",
     "schema:brand": "ハミングバードソフト (Hummingbird Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -54,6 +54,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988002252015",
+    "schema:productID": "X5053~55",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

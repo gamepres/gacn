@@ -53,6 +53,7 @@
     },
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FURH13004",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3991",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

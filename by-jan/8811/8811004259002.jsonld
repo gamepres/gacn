@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "信長の野望 全・国・版",
-    "schema:version": "AV版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUKN19002",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

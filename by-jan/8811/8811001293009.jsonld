@@ -54,6 +54,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988013010796",
+    "schema:productID": "M98J5551",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

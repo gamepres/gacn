@@ -54,6 +54,7 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "X6G001F",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

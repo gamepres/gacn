@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サイレントメビウス CASE：TITANIC",
-    "schema:version": "ディスク5.25\"版",
     "schema:brand": "ガイナックス (Gainax)",
     "schema:publisher": {
       "@type": "schema:Organization",

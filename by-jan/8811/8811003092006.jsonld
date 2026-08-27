@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "EGGY",
-    "schema:version": "8001ｍｋIISR専用版",
     "schema:brand": "ボーステック (Bothtec)",
     "schema:publisher": {
       "@type": "schema:Organization",

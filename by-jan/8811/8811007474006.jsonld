@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Business Tour",
-    "schema:version": "テープ版",
     "schema:brand": "ボーステック (Bothtec)",
     "schema:publisher": {
       "@type": "schema:Organization",

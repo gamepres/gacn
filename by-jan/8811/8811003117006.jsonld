@@ -53,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "SD7401",
+    "ma:distributionCode": "FUBT13007",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

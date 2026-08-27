@@ -53,6 +53,8 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "110R",
+    "ma:distributionCode": "SIKN16003",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

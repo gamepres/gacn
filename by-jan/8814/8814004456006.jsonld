@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814004456006",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "dragon quest monsters 2 maruta no fushigina kagi luca no tabidachi iru no boken koshiki guide book jokan fusigina isekai hen",
+        "@language": "ja-Latn"
+      },
+      "ドラゴンクエストモンスターズ2 マルタのふしぎな鍵 ルカの旅立ち イルの冒険 公式ガイドブック 上巻●ふしぎな異世界編",
+      {
+        "@value": "ドラゴン クエスト モンスターズ ツー マルタ ノ フシギナ カギ ルカ ノ タビダチ イル ノ ボウケン コウシキ ガイド ブック ジョウカン フシギナイ セカイ ヘン",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "doragon kuesuto monsutāzu tsū maruta no fushigina kagi ruka no tabidachi iru no bōken kōshiki gaido bukku jōkan fushiginai sekai hen",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ドラゴンクエストモンスターズ2 マルタのふしぎな鍵 ルカの旅立ち イルの冒険 公式ガイドブック 上巻●ふしぎな異世界編",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社エニックス",
+        {
+          "@value": "Kabushiki Gaisha Enix",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャエニックス",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "エニックス"
+    },
+    "schema:price": "1000",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814004456006",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20241203-0053.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2024-12-03",
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Enix",
+        "schema:legalName": [
+          "株式会社エニックス",
+          {
+            "@value": "Kabushiki Gaisha Enix",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャエニックス",
+            "@language": "ja-Hrkt"
+          }
+        ]
+      },
+      "schema:copyrightYear": 2001,
+      "schema:copyrightNotice": "© 2001 Enix",
+      "dcterms:rights": "© 2001 Enix. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814004456006",
+      "ma:materialIdentifier": "8814004456006",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "2001-05-03",
+    "schema:isbn": "4757504497"
+  }
+}

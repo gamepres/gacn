@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "FRAY",
-    "schema:version": "turboR版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

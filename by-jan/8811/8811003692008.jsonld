@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スターフリート",
-    "schema:version": "8001mkIIブック版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

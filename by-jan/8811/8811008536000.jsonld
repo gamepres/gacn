@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "蒼き狼と白き牝鹿 ジンギスカン with サウンドウェア（ミュージックテープ）",
-    "schema:version": "サウンドウェア付・旧版",
+    "schema:version": "サウンドウェア付",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

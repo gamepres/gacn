@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ハイドライド",
-    "schema:version": "ディスク・3.5インチ版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TEM53",
+    "ma:distributionCode": "FUTR13019",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

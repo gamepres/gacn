@@ -53,6 +53,7 @@
     },
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "BX1095",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

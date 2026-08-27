@@ -53,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S6G0068",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

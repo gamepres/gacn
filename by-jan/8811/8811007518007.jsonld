@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・コックピット",
-    "schema:version": "FR/MR用",
     "schema:brand": "コムパック (Compac)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -56,7 +55,7 @@
     "schema:priceCurrency": "JPY",
     "schema:productID": "APD094",
     "schema:gamePlatform": {
-      "@id": "gps:PC8801mkIISR"
+      "@id": "gps:PC8801mkIIMR"
     },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",

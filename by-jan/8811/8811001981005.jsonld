@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ポートピア連続殺人事件",
-    "schema:version": "初期",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

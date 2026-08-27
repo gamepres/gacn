@@ -54,6 +54,8 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988608823527",
+    "schema:productID": "82352",
+    "ma:distributionCode": "SIMR16022",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

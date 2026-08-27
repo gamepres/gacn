@@ -53,6 +53,8 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S06G0110P1",
+    "ma:distributionCode": "SIDF16057",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

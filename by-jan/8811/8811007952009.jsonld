@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "太陽の神殿",
-    "schema:version": "旧",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

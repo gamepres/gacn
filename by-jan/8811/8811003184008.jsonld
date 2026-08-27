@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "うる星やつら ～恋のサバイバル・バースディ～",
-    "schema:version": "ロム版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

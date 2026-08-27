@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ホワイトホール",
-    "schema:version": "8版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TFM008",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

@@ -41,6 +41,10 @@
       "schema:legalName": [
         "ソフト屋しゃんばら",
         {
+          "@value": "Softya Shanbara",
+          "@language": "ja-Latn"
+        },
+        {
           "@value": "ソフトヤシャンバラ",
           "@language": "ja-Hrkt"
         }
@@ -117,9 +121,13 @@
       "schema:dateCreated": "2019-02-27",
       "schema:copyrightHolder": {
         "@type": "schema:Organization",
-        "schema:name": "ソフト屋しゃんばら",
+        "schema:name": "Softya Shanbara",
         "schema:legalName": [
           "ソフト屋しゃんばら",
+          {
+            "@value": "Softya Shanbara",
+            "@language": "ja-Latn"
+          },
           {
             "@value": "ソフトヤシャンバラ",
             "@language": "ja-Hrkt"
@@ -127,8 +135,8 @@
         ]
       },
       "schema:copyrightYear": 1988,
-      "schema:copyrightNotice": "© 1988 ソフト屋しゃんばら",
-      "dcterms:rights": "© 1988 ソフト屋しゃんばら. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:copyrightNotice": "© 1988 Softya Shanbara",
+      "dcterms:rights": "© 1988 Softya Shanbara. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
       "schema:license": {
         "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
       },

@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814003252005",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "nobunaga no yabo sengoku gunyuden guide book",
+        "@language": "ja-Latn"
+      },
+      "信長の野望 戦国群雄伝 ガイドブック",
+      {
+        "@value": "ノブナガ ノ ヤボウ センゴク グンユウデン ガイド ブック",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "nobunaga no yabō sengoku gun'yūden gaido bukku",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "信長の野望 戦国群雄伝 ガイドブック",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社光栄",
+        {
+          "@value": "Kabushiki Gaisha Koei",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャコウエイ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "光栄"
+    },
+    "schema:price": "910",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814003252005",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20230812-0021.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2023-08-12",
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Koei",
+        "schema:legalName": [
+          "株式会社光栄",
+          {
+            "@value": "Kabushiki Gaisha Koei",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャコウエイ",
+            "@language": "ja-Hrkt"
+          }
+        ]
+      },
+      "schema:copyrightYear": 1990,
+      "schema:copyrightNotice": "© 1990 Koei",
+      "dcterms:rights": "© 1990 Koei. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814003252005",
+      "ma:materialIdentifier": "8814003252005",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "1990-02-05",
+    "schema:isbn": "490630012X"
+  }
+}

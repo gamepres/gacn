@@ -54,6 +54,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988002117529",
+    "schema:productID": "F3534~5",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

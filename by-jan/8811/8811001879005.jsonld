@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "コスミックドライブ",
-    "schema:version": "MZ-1200版",
     "schema:brand": "セブンターキー (Seven Turkey)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "2800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "E3002",
     "schema:gamePlatform": {
       "@id": "gps:MZ1200"
     },

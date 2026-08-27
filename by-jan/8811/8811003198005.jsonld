@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドリームランド",
-    "schema:version": "8001mkII版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

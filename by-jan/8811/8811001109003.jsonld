@@ -53,6 +53,8 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TF7001",
+    "ma:distributionCode": "FUTJ13002",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

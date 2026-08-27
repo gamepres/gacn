@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サンダーフォース",
-    "schema:version": "テープ版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TF7010",
+    "ma:distributionCode": "FUTJ13011",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

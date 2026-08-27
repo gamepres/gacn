@@ -54,6 +54,8 @@
     },
     "schema:price": "6900",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "T8S001",
+    "ma:distributionCode": "NFTJ16001",
     "schema:gamePlatform": {
       "@id": "gps:PC8001mkIISR"
     },

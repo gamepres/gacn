@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・スターワールドⅡ",
-    "schema:version": "旧版・FM-7/8",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

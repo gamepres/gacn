@@ -54,6 +54,7 @@
     "schema:price": "7200",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988609421159",
+    "schema:productID": "TE8515",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

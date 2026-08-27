@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:gtin": "4959087200024",
     "schema:gamePlatform": {
       "@id": "gps:PC8801mkIISR"
     },

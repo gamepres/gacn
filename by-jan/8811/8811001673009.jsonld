@@ -54,6 +54,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988698010319",
+    "ma:distributionCode": "SJSP43001",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

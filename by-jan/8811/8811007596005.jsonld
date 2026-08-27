@@ -53,6 +53,7 @@
     },
     "schema:price": "2800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "NEMD23006",
     "schema:gamePlatform": {
       "@id": "gps:PC8001mkII"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "天使たちの午後",
-    "schema:version": "初版",
     "schema:brand": "ジャスト (Jast)",
     "schema:publisher": {
       "@type": "schema:Organization",

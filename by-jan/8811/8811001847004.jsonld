@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ザナドゥ",
-    "schema:version": "SR・修正版",
+    "schema:version": "修正版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

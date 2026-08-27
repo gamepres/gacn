@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "かわいそう物語",
-    "schema:version": "VA版",
     "schema:brand": "システムソフト (System Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ゼクサス 光速2000光年",
-    "schema:version": "ディスク版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",

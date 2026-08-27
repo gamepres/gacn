@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サンダーフォース コンストラクション",
-    "schema:version": "X1D版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6900",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TX1015",
+    "ma:distributionCode": "SITJ16015",
     "schema:gamePlatform": {
       "@id": "gps:X1D"
     },

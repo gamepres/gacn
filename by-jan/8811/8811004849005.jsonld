@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "伊忍道 打倒信長",
-    "schema:version": "ディスク・通常版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

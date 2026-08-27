@@ -54,6 +54,8 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988608725432",
+    "schema:productID": "725432",
+    "ma:distributionCode": "FUMR19001",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

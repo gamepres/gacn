@@ -53,6 +53,7 @@
     },
     "schema:price": "6000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WA1049G",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

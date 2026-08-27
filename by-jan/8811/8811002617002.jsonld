@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "チェスプログラム",
-    "schema:version": "旧版",
     "schema:brand": "アイオー (I/O)",
     "schema:publisher": {
       "@type": "schema:Organization",

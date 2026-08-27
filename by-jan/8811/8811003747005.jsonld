@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Punch Ball Mario Bros.",
-    "schema:version": "テープ版",
     "schema:brand": "任天堂 (Nintendo)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3600",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XC2014",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

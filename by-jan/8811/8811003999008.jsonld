@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "トリトーン",
-    "schema:version": "ロム版",
     "schema:brand": "ザイン (Sein)",
     "schema:publisher": {
       "@type": "schema:Organization",

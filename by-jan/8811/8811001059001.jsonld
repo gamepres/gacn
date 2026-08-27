@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SJDW23001",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

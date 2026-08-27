@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ロイヤルブラッド",
-    "schema:version": "ディスク・通常版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

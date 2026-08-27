@@ -53,6 +53,7 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SIKN16004",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

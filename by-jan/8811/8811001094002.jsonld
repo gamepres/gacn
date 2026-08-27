@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サンダーフォースⅡ",
-    "schema:version": "旧パッケージ",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4907095000235",
+    "ma:distributionCode": "SJTJ13001",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミステリーハウス〈1〉",
-    "schema:version": "ディスク版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",

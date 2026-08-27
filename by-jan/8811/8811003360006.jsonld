@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "覇邪の封印",
-    "schema:version": "ロム版",
     "schema:brand": "ケイジーディーソフト (KGD Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

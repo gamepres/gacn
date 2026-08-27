@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "三國志",
-    "schema:version": "AV版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,7 @@
     "schema:price": "14800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988615000034",
+    "ma:distributionCode": "FUKN19001",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

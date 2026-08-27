@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ギャラクティック ウォーズ 1",
-    "schema:version": "再販・テープ版",
+    "schema:version": "再販",
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [

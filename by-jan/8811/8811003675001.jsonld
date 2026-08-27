@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "フラッピー",
-    "schema:version": "テープ版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S6G0101",
+    "ma:distributionCode": "SIDF16042",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ぽよ～んぽよょ～ん",
-    "schema:version": "ディスク版",
     "schema:brand": "キャリーソフト (Carry Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

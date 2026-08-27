@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "プロ野球ファン！ テレネットスタジアム",
-    "schema:version": "ディスク版",
     "schema:brand": "テレネット (Telenet)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "大戦略FM",
-    "schema:version": "ディスク5.25\"版",
     "schema:brand": "システムソフト (System Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

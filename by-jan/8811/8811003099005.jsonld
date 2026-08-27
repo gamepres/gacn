@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Space Diamond",
-    "schema:version": "ディスク版",
     "schema:brand": "ボーステック (Bothtec)",
     "schema:publisher": {
       "@type": "schema:Organization",

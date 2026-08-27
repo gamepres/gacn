@@ -53,6 +53,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WA1020G",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

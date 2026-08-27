@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ホテル ウォーズ",
-    "schema:version": "3.5インチ版",
     "schema:brand": "ボーステック (Bothtec)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "7500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "SD8617",
+    "ma:distributionCode": "FUBT13016",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

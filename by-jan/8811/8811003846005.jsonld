@@ -53,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "SHG131",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

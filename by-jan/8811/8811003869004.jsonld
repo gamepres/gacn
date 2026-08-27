@@ -53,6 +53,7 @@
     },
     "schema:price": "3500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "GS1002",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

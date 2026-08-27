@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ソリテア ロイヤル",
-    "schema:version": "77版",
     "schema:brand": "ゲームアーツ (Game Arts)",
     "schema:publisher": {
       "@type": "schema:Organization",

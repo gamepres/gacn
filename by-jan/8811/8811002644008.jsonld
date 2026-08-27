@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "チャンピオン バルダーダッシュ",
-    "schema:version": "ディスク版",
     "schema:brand": "コンプティーク (Comptiq)",
     "schema:publisher": {
       "@type": "schema:Organization",

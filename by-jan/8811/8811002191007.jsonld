@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "T.N.T. Bomb Bomb",
-    "schema:version": "8001mkII版",
     "schema:brand": "シンキングラビット (Thinking Rabbit)",
     "schema:publisher": {
       "@type": "schema:Organization",

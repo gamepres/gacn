@@ -53,6 +53,7 @@
     },
     "schema:price": "5000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "QD1003",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

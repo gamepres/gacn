@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サンダーフォース コンストラクション",
-    "schema:version": "5インチ版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6900",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TF7011",
+    "ma:distributionCode": "FUTJ13012",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "K40M5047",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

@@ -53,6 +53,8 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TE20",
+    "ma:distributionCode": "FUTR13007",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

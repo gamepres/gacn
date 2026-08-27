@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スーパーゴルフ",
-    "schema:version": "初期",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "QA1003",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

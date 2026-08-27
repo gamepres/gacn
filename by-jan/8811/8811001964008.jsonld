@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ニュートロン",
-    "schema:version": "ディスク版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

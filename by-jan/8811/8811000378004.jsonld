@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ジャン狂",
-    "schema:version": "MZ-1500版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "QD1001",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

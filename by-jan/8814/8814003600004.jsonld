@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814003600004",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "super contra kanzen koryaku technique book",
+        "@language": "ja-Latn"
+      },
+      "スーパー魂斗羅 完全攻略テクニックブック",
+      {
+        "@value": "スーパー コントラ カンゼン コウリャク テクニック ブック",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "sūpā kontora kanzen kōryaku tekunikku bukku",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "スーパー魂斗羅 完全攻略テクニックブック",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社徳間コミュニケーションズ",
+        {
+          "@value": "Kabushiki Gaisha Tokuma Communications",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャトクマコミュニケーションズ",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "徳間コミュニケーションズ"
+    },
+    "schema:price": "480",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814003600004",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20230907-0020.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2023-09-07",
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Tokuma Communications",
+        "schema:legalName": [
+          "株式会社徳間コミュニケーションズ",
+          {
+            "@value": "Kabushiki Gaisha Tokuma Communications",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャトクマコミュニケーションズ",
+            "@language": "ja-Hrkt"
+          }
+        ]
+      },
+      "schema:copyrightYear": 1990,
+      "schema:copyrightNotice": "© 1990 Tokuma Communications",
+      "dcterms:rights": "© 1990 Tokuma Communications. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814003600004",
+      "ma:materialIdentifier": "8814003600004",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "1990-03-10",
+    "schema:isbn": "4886582095"
+  }
+}

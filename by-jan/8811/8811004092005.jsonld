@@ -53,6 +53,8 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "F2G0101",
+    "ma:distributionCode": "FUDF13010",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

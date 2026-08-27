@@ -54,6 +54,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988607102692",
+    "schema:productID": "A51041",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ナイトライフ",
-    "schema:version": "ディスク・再販",
+    "schema:version": "再販",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

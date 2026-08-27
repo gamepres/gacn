@@ -54,6 +54,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "Z1043",
     "schema:gamePlatform": {
       "@id": "gps:MZ80KC"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "A51014",
     "ma:distributionCode": "SIHI16179",
     "schema:gamePlatform": {
       "@id": "gps:X1Turbo"

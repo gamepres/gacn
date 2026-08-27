@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "VADER",
-    "schema:version": "テープ版",
     "schema:brand": "ウィンキーソフト (Winky Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

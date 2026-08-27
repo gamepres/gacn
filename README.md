@@ -1,8 +1,7 @@
 # GACN — Game Archive Control Number
 
-RDF/JSON-LD catalog of vintage Japanese computer and console games,
-published by the **Game Preservation Society**
-(特定非営利活動法人ゲーム保存協会 / NPO Game Preservation Society, Tokyo, Japan).
+RDF/JSON-LD catalog of vintage Japanese games and related materials,
+published by the **Game Preservation Society** (特定非営利活動法人ゲーム保存協会 / NPO Game Preservation Society, Tokyo, Japan).
 
 日本語版は下にあります — [Japanese version below](#日本語).
 
@@ -12,15 +11,22 @@ published by the **Game Preservation Society**
 
 **GACN** (Game Archive Control Number) is a persistent identifier
 assigned by the Game Preservation Society (GPS) to each catalogued
-vintage Japanese computer or console game edition in its archive.
-Every GACN corresponds to a single physical edition — a specific
-release on a specific platform, with specific packaging, not the
-abstract "game title."
+item in its archive. Every GACN corresponds to a single concrete
+manifestation — a specific game edition on a specific platform with
+specific packaging, or, since the 2026-08 cycle, a specific print
+publication (strategy guides, magazines, and other game- and
+computer-related print materials) — not the abstract "title."
+
+The GACN is GPS's **own identifier**, minted independently of any JAN
+code (Japanese Article Number). When an item carries a JAN code, that
+code is recorded separately in the RDF record as `schema:gtin`.
 
 This repository publishes the full catalog as Linked Open Data:
 
-- **Per-record JSON-LD files**, sharded by JAN prefix
-  (e.g. `by-jan/8811/8811000742003.jsonld`).
+- **Per-record JSON-LD files**, sharded by identifier prefix
+  (e.g. `by-jan/8811/8811000742003.jsonld` — the `by-jan/` directory
+  name is historical; the shard key is the first four digits of the
+  GACN).
 - **A combined bundle** containing all records in a single file.
 - **Regenerated automatically** when the upstream GPS database changes.
 
@@ -31,17 +37,19 @@ including for commercial purposes, without asking permission.
 ## Vocabulary
 
 Records in this repository use the **GPS Vocabulary**, a controlled
-RDF vocabulary for vintage Japanese computer-game cataloging,
-published at:
+RDF vocabulary for the cataloging of vintage Japanese game- and
+computer-related materials, published at:
 
-> **https://www.gamepres.org/vocab**
+> **<https://www.gamepres.org/vocab>**
 
-The vocabulary covers media types, platforms, identifier schemes,
-and organization types specific to the Japanese vintage game market.
-It extends [schema.org](https://schema.org) and is designed to be
-compatible with [MADB](https://mediaarts-db.artmuseums.go.jp/) (the
-Japanese government's Media Arts Database) where the domains overlap,
-while providing finer-grained vocabulary for areas MADB does not cover.
+The vocabulary covers media types, platforms, a manifestation
+hierarchy spanning the catalog's product categories, identifier
+schemes, and organization types specific to the Japanese vintage
+game market. It extends [schema.org](https://schema.org) and is
+designed to be compatible with
+[MADB](https://mediaarts-db.artmuseums.go.jp/) (the Japanese
+government's Media Arts Database) where the domains overlap, while
+providing finer-grained vocabulary for areas MADB does not cover.
 
 ## Data access
 
@@ -51,13 +59,14 @@ one record or many:
 **Per-record (live, always current):**
 
 ```
-https://gacn.jp/rdf/{JAN}
+https://gacn.jp/rdf/{GACN}
 ```
 
-Returns a single JSON-LD record for one Package, generated live from the
+Returns a single JSON-LD record for one item, generated live from the
 GPS database at the moment of request. Best for spot-lookups, link
 resolution, or applications that need the freshest data on a known
-identifier. Example: `https://gacn.jp/rdf/8811000742003`.
+identifier. Examples: `https://gacn.jp/rdf/8811000742003` (a game),
+`https://gacn.jp/rdf/8814004461000` (a print publication).
 
 **Bulk (snapshot, this repository):**
 
@@ -66,18 +75,18 @@ needing the full corpus should clone or download from here rather than
 iterating the per-record endpoint. The dataset is regenerated and
 re-published whenever the GPS source database is updated.
 
-```bash
+```
 git clone https://github.com/gamepres/gacn.git
 ```
 
-The `bundle/gacn-full.jsonld` file contains all records as a single
-`@graph` array — convenient for SPARQL ingestion or one-shot processing.
-The `by-jan/{prefix}/{jan}.jsonld` shards are equivalent per-record
+The `bundle/gacn-full.jsonld` file contains all records as a single `@graph` array — convenient for SPARQL ingestion or one-shot processing.
+The `by-jan/{prefix}/{gacn}.jsonld` shards are equivalent per-record
 files, identical in content to the live endpoint.
 
 Both channels emit records under the same vocabulary
-([https://www.gamepres.org/vocab](https://www.gamepres.org/vocab))
-and with the same licensing.
+(<https://www.gamepres.org/vocab>)
+and with the same licensing. See `MANIFEST.json` for the record counts
+of the current snapshot, including the games / print-publication split.
 
 ## Repository layout
 
@@ -85,10 +94,13 @@ and with the same licensing.
 gacn/
 ├── README.md                  This file
 ├── LICENSE                    CC0 1.0 Universal
-├── MANIFEST.json              Generation stats (record count, timestamp)
-├── by-jan/                    Per-record files, sharded by JAN prefix
-│   └── 8811/
-│       ├── 8811000742003.jsonld
+├── MANIFEST.json              Generation stats (record counts, timestamp)
+├── by-jan/                    Per-record files, sharded by GACN prefix
+│   ├── 8811/
+│   │   ├── 8811000742003.jsonld
+│   │   └── ...
+│   └── 8814/
+│       ├── 8814004461000.jsonld
 │       └── ...
 └── bundle/
     └── gacn-full.jsonld       Combined single-file bundle
@@ -101,53 +113,58 @@ please use the following form:
 
 > Game Preservation Society. *GACN — Game Archive Control Number*.
 > RDF/JSON-LD catalog. Tokyo: Game Preservation Society.
-> Retrieved from https://github.com/gamepres/gacn
+> Retrieved from <https://github.com/gamepres/gacn>
 
-For a specific record, append the GACN or JAN:
+For a specific record, append the GACN:
 
 > Game Preservation Society. *GACN record 8811000742003*.
-> Retrieved from https://github.com/gamepres/gacn/blob/main/by-jan/8811/8811000742003.jsonld
+> Retrieved from <https://github.com/gamepres/gacn/blob/main/by-jan/8811/8811000742003.jsonld>
 
 ## About the Game Preservation Society
 
 The Game Preservation Society is a Tokyo-based non-profit dedicated
-to the preservation of vintage Japanese computer and console games,
+to the preservation of vintage Japanese games and related materials,
 with a particular focus on software released between the late 1970s
-and the 1990s. GPS maintains a physical archive of original software
-and packaging, performs long-term bit-preservation of original media,
-and publishes catalog metadata for research and curatorial use.
+and the 1990s. GPS maintains a physical archive of original software,
+print publications, and packaging, performs long-term bit-preservation
+of original media, and publishes catalog metadata for research and
+curatorial use.
 
-More information: **https://www.gamepres.org/en/**
+More information: **<https://www.gamepres.org/en/>**
 
 ## Contact
 
 For questions about the catalog, the vocabulary, or collaborations:
 
-- Contact form: https://www.gamepres.org/en/contact-visitor/
-- Website: https://www.gamepres.org/en/
-- GitHub issues: https://github.com/gamepres/gacn/issues
+- Contact form: <https://www.gamepres.org/en/contact-visitor/>
+- Website: <https://www.gamepres.org/en/>
+- GitHub issues: <https://github.com/gamepres/gacn/issues>
 
 ---
 
-<a id="日本語"></a>
-
 # GACN — ゲームアーカイブ管理番号
 
-特定非営利活動法人ゲーム保存協会(Game Preservation Society)が公開する、
-日本のレトロゲームの RDF/JSON-LD 形式カタログです。
+特定非営利活動法人ゲーム保存協会（Game Preservation Society）が公開する、
+日本のレトロゲームおよび関連資料の RDF/JSON-LD 形式カタログです。
 
 ## GACN とは
 
-**GACN**(Game Archive Control Number / ゲームアーカイブ管理番号)は、
-ゲーム保存協会(GPS)がアーカイブに収蔵する日本のレトロゲームの
-各版(エディション)に付与する永続的識別子です。各 GACN は、
-抽象的な「タイトル」ではなく、特定のプラットフォーム・特定の
-流通形態で発売された具体的な版一件一件に対応しています。
+**GACN**（Game Archive Control Number / ゲームアーカイブ管理番号）は、
+ゲーム保存協会（GPS）がアーカイブに収蔵する各資料に付与する永続的
+識別子です。各 GACN は、抽象的な「タイトル」ではなく、具体的な製品
+一件一件——特定のプラットフォーム・特定の流通形態で発売されたゲームの
+版、および 2026年8月サイクル以降は紙媒体資料（攻略本、雑誌、その他の
+ゲーム・コンピュータ関連印刷資料）——に対応しています。
+
+GACN は GPS **独自の識別子**であり、JAN コードとは独立して付与され
+ます。資料が JAN コードを持つ場合、当該コードは RDF レコード内に
+別途 `schema:gtin` として記録されます。
 
 本リポジトリは、そのカタログ全体を Linked Open Data として公開します:
 
-- **レコード単位の JSON-LD ファイル**(JAN コード先頭4桁で分類)
-  例:`by-jan/8811/8811000742003.jsonld`
+- **レコード単位の JSON-LD ファイル**(識別子の先頭4桁で分類。
+  例:`by-jan/8811/8811000742003.jsonld`。`by-jan/` というディレクトリ
+  名は歴史的なもので、分類キーは GACN の先頭4桁です)
 - **統合バンドル**(全レコードを 1 ファイルにまとめたもの)
 - 上流の GPS データベース更新時に**自動再生成**
 
@@ -156,18 +173,19 @@ For questions about the catalog, the vocabulary, or collaborations:
 
 ## 使用語彙
 
-本リポジトリのレコードは、日本のレトロゲーム目録作成のために
-設計された制御された RDF 語彙である **GPS Vocabulary** を使用しています。
+本リポジトリのレコードは、日本のレトロゲームおよびコンピュータ関連資料の
+目録作成のための統制 RDF 語彙である **GPS Vocabulary** を使用しています。
 公開場所:
 
-> **https://www.gamepres.org/vocab**
+> **<https://www.gamepres.org/vocab>**
 
-この語彙は、メディア形態、プラットフォーム、識別子スキーム、
-組織種別など、日本のレトロゲーム市場に固有の概念をカバー
-します。[schema.org](https://schema.org) を拡張し、対象領域が
-重複する範囲では[文化庁メディア芸術データベース(MADB)](https://mediaarts-db.artmuseums.go.jp/)
-と互換性を保ちつつ、MADB が扱わない領域についてはより細粒度の
-語彙を提供します。
+この語彙は、メディア形態、プラットフォーム、カタログの商品カテゴリを
+包含する製品(Manifestation)階層、識別子スキーム、組織種別など、
+日本のレトロゲーム市場に固有の概念をカバーします。
+[schema.org](https://schema.org) を拡張し、対象領域が重複する範囲では
+[文化庁メディア芸術データベース(MADB)](https://mediaarts-db.artmuseums.go.jp/)
+と互換性を保ちつつ、MADB が扱わない領域についてはより細粒度の語彙を
+提供します。
 
 ## データへのアクセス
 
@@ -176,12 +194,13 @@ For questions about the catalog, the vocabulary, or collaborations:
 **個別レコード(ライブ、常に最新):**
 
 ```
-https://gacn.jp/rdf/{JAN}
+https://gacn.jp/rdf/{GACN}
 ```
 
-GPSデータベースから即時生成される、単一Packageの JSON-LD レコードを返します。
+GPSデータベースから即時生成される、単一資料の JSON-LD レコードを返します。
 個別の参照、リンクの解決、または既知の識別子について最新データを必要とする
-アプリケーションに最適です。例:`https://gacn.jp/rdf/8811000742003`。
+アプリケーションに最適です。例:`https://gacn.jp/rdf/8811000742003`
+(ゲーム)、`https://gacn.jp/rdf/8814004461000`(紙媒体資料)。
 
 **一括(スナップショット、本リポジトリ):**
 
@@ -190,18 +209,19 @@ GPSデータベースから即時生成される、単一Packageの JSON-LD レ�
 ダウンロードを行ってください。データセットは GPS 元データベースの更新に応じて
 再生成・再公開されます。
 
-```bash
+```
 git clone https://github.com/gamepres/gacn.git
 ```
 
 `bundle/gacn-full.jsonld` は全レコードを単一の `@graph` 配列として収録した
-ファイルで、SPARQL への投入や一括処理に便利です。
-`by-jan/{先頭4桁}/{JAN}.jsonld` の各レコードファイルは、ライブエンドポイントと
+ファイルで、SPARQL への投入や一括処理に便利です。 `by-jan/{先頭4桁}/{GACN}.jsonld` の各レコードファイルは、ライブエンドポイントと
 内容が同一です。
 
 両チャネルとも同じ語彙
-([https://www.gamepres.org/vocab](https://www.gamepres.org/vocab))
-および同じライセンス条件で公開しています。
+(<https://www.gamepres.org/vocab>)
+および同じライセンス条件で公開しています。現行スナップショットの
+レコード数(ゲーム/紙媒体の内訳を含む)は `MANIFEST.json` を参照して
+ください。
 
 ## リポジトリ構成
 
@@ -210,9 +230,12 @@ gacn/
 ├── README.md                  本ファイル
 ├── LICENSE                    CC0 1.0 Universal
 ├── MANIFEST.json              生成統計(レコード数、生成日時)
-├── by-jan/                    レコード単位ファイル(JAN 先頭4桁別)
-│   └── 8811/
-│       ├── 8811000742003.jsonld
+├── by-jan/                    レコード単位ファイル(GACN 先頭4桁別)
+│   ├── 8811/
+│   │   ├── 8811000742003.jsonld
+│   │   └── ...
+│   └── 8814/
+│       ├── 8814004461000.jsonld
 │       └── ...
 └── bundle/
     └── gacn-full.jsonld       統合バンドル
@@ -224,28 +247,26 @@ gacn/
 以下の形式をご利用ください:
 
 > 特定非営利活動法人ゲーム保存協会.『GACN — ゲームアーカイブ管理番号』.
-> RDF/JSON-LD カタログ.東京:ゲーム保存協会.
-> https://github.com/gamepres/gacn より取得.
+> RDF/JSON-LD カタログ.東京:ゲーム保存協会. <https://github.com/gamepres/gacn> より取得.
 
-特定のレコードを引用する場合は、GACN または JAN を付記してください:
+特定のレコードを引用する場合は、GACN を付記してください:
 
-> 特定非営利活動法人ゲーム保存協会.『GACN レコード 8811000742003』.
-> https://github.com/gamepres/gacn/blob/main/by-jan/8811/8811000742003.jsonld より取得.
+> 特定非営利活動法人ゲーム保存協会.『GACN レコード 8811000742003』. <https://github.com/gamepres/gacn/blob/main/by-jan/8811/8811000742003.jsonld> より取得.
 
 ## ゲーム保存協会について
 
-ゲーム保存協会は、日本のレトロゲーム(特に 1970 年代後半から
-1990 年代にかけて発売されたソフトウェア)の保存を目的とする東京の
-特定非営利活動法人です。オリジナル媒体・パッケージの物理アーカイブ
-の運営、オリジナルメディアの長期ビット保存、研究・学芸用途向けの
-カタログメタデータの公開を行っています。
+ゲーム保存協会は、日本のレトロゲームおよび関連資料(特に 1970 年代
+後半から 1990 年代にかけて発売されたソフトウェア)の保存を目的とする
+東京の特定非営利活動法人です。オリジナルのソフトウェア・紙媒体資料・
+パッケージの物理アーカイブの運営、オリジナルメディアの長期ビット保存、
+研究・学芸用途向けのカタログメタデータの公開を行っています。
 
-詳細:**https://www.gamepres.org/**
+詳細:**<https://www.gamepres.org/>**
 
 ## お問い合わせ
 
 カタログ・語彙・連携に関するお問い合わせ:
 
-- お問い合わせフォーム:https://www.gamepres.org/contact-visitor/
-- ウェブサイト:https://www.gamepres.org/
-- GitHub Issues:https://github.com/gamepres/gacn/issues
+- お問い合わせフォーム:<https://www.gamepres.org/contact-visitor/>
+- ウェブサイト:<https://www.gamepres.org/>
+- GitHub Issues:<https://github.com/gamepres/gacn/issues>

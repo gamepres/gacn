@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "信長の野望 武将風雲録",
-    "schema:version": "NOTE専用",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

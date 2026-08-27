@@ -53,6 +53,7 @@
     },
     "schema:price": "3000",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SIZA15006",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

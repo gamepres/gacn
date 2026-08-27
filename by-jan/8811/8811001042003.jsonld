@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ハイドライド・Ⅱ",
-    "schema:version": "ディスク版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,8 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988604040645",
+    "schema:productID": "TED064",
+    "ma:distributionCode": "SITR16008",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

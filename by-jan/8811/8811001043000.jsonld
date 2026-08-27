@@ -54,6 +54,8 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988604040850",
+    "schema:productID": "TED85",
+    "ma:distributionCode": "SITR16011",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

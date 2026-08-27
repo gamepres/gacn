@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・コックピット",
-    "schema:version": "SR版",
     "schema:brand": "コムパック (Compac)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -54,6 +54,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4907095000136",
+    "ma:distributionCode": "SITJ16027",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

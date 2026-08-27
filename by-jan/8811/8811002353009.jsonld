@@ -53,6 +53,7 @@
     },
     "schema:price": "3400",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP1086",
     "schema:gamePlatform": {
       "@id": "gps:MZ80B"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "信長の野望 全・国・版",
-    "schema:version": "SR版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

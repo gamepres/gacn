@@ -53,6 +53,7 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUKN13041",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

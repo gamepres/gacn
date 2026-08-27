@@ -54,6 +54,7 @@
     "schema:price": "11600",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988609035097",
+    "schema:productID": "HI8935",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

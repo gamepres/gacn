@@ -54,6 +54,7 @@
     "schema:price": "4900",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4961997000564",
+    "schema:productID": "DP3205025",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

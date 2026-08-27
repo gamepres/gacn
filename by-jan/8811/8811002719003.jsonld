@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "大戦略X1",
-    "schema:version": "旧版",
     "schema:brand": "システムソフト (System Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

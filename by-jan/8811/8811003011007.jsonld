@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "デゼニランド",
-    "schema:version": "テープ版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XC2001",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "K40J5507",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

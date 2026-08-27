@@ -54,6 +54,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4967652101027",
+    "ma:distributionCode": "FURH19001",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

@@ -54,6 +54,7 @@
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988002126316",
+    "schema:productID": "P5037",
     "schema:gamePlatform": {
       "@id": "gps:PC8801mkIISR"
     },

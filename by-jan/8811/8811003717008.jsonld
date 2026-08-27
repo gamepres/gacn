@@ -53,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LA5001",
+    "ma:distributionCode": "FUHI13087",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

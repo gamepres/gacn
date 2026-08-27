@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "花札狂",
-    "schema:version": "ディスク版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "A51005",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

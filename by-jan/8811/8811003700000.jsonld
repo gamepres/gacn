@@ -53,6 +53,7 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "NHS45",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

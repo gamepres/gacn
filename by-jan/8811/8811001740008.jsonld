@@ -53,6 +53,7 @@
     },
     "schema:price": "3000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "P202",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

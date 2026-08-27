@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ばってんタヌキの大冒険",
-    "schema:version": "SR版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

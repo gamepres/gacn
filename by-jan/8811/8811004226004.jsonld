@@ -68,6 +68,7 @@
       "@id": "gps:Floppy5_25_2D"
     },
     "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "1 computer disc cartridge",
     "ma:materialIdentifier": "8811004226004",
     "schema:sameAs": "https://mediaarts-db.artmuseums.go.jp/id/M862135",
     "schema:datePublished": "1985",

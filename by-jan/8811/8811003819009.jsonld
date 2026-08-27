@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミステリーハウスⅡ Vol.2",
-    "schema:version": "テープ版",
     "schema:brand": "マイクロキャビン (Microcabin)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "CM42",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

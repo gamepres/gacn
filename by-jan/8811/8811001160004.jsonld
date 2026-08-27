@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スカイダイバー",
-    "schema:version": "8001mkII版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

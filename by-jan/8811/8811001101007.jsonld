@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "バックギャモン",
-    "schema:version": "8001版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

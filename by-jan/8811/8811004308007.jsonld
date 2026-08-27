@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドラゴンスレイヤー",
-    "schema:version": "88テープ版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

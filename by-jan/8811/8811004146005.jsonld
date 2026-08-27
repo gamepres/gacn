@@ -53,6 +53,8 @@
     },
     "schema:price": "3600",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LA2006",
+    "ma:distributionCode": "FUHI13089",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

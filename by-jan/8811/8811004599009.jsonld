@@ -62,6 +62,7 @@
       "@id": "gps:CassetteData"
     },
     "ma:mediaFormat": "コンパクトカセット 磁気テープ",
+    "schema:materialExtent": "1 computer disc cartridge",
     "ma:materialIdentifier": "8811004599009",
     "gps:warrantedHardware": [
       "PC-6001",

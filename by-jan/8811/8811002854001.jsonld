@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "カリフォルニア ウインド",
-    "schema:version": "7版",
     "schema:brand": "チャンピオンソフト (Champion Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

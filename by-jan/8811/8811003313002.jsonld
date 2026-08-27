@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "水滸伝 天命の誓い",
-    "schema:version": "通常版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988615000881",
+    "ma:distributionCode": "FUKN19005",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ガウディ バルセロナの風",
-    "schema:version": "2HD版",
     "schema:brand": "ウルフチーム (Wolf Team)",
     "schema:publisher": {
       "@type": "schema:Organization",

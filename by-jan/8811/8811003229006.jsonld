@@ -53,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "MN201002",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

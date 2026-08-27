@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "南太平洋アドベンチャー",
-    "schema:version": "テープ版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",

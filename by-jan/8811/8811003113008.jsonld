@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "レリクス",
-    "schema:version": "3.5インチ版",
     "schema:brand": "ボーステック (Bothtec)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -55,6 +54,7 @@
     "schema:price": "7200",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988609732156",
+    "schema:productID": "SD8515",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

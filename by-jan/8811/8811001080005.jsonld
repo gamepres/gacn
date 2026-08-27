@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "2001年宇宙の旅",
-    "schema:version": "8版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TFM001",
+    "ma:distributionCode": "FUTJ11001",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

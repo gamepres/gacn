@@ -53,6 +53,7 @@
     },
     "schema:price": "4300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "C711",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

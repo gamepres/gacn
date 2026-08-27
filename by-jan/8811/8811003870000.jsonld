@@ -53,6 +53,7 @@
     },
     "schema:price": "2500",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SHSF28001",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

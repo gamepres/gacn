@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ザ・ブラックオニキス",
-    "schema:version": "ディスク・SR版",
     "schema:brand": "ビーピーエス (BPS)",
     "schema:publisher": {
       "@type": "schema:Organization",

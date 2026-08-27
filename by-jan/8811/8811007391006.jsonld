@@ -53,6 +53,7 @@
     },
     "schema:price": "3600",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "L1201",
     "schema:gamePlatform": {
       "@id": "gps:PC8801"
     },

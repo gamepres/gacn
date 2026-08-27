@@ -53,6 +53,7 @@
     },
     "schema:price": "6500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3202300",
     "schema:gamePlatform": {
       "@id": "gps:MZ2500"
     },

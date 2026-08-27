@@ -53,6 +53,7 @@
     },
     "schema:price": "3000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WA1002",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

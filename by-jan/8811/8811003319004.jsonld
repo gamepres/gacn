@@ -54,6 +54,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988615001277",
+    "ma:distributionCode": "FUKN19009",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

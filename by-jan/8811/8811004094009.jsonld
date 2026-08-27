@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サンダーフォース コンストラクション",
-    "schema:version": "16β版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6900",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "T16001",
+    "ma:distributionCode": "FUTJ16001",
     "schema:gamePlatform": {
       "@id": "gps:FM16Beta"
     },

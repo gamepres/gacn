@@ -54,6 +54,7 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988604090664",
+    "schema:productID": "TEM066",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

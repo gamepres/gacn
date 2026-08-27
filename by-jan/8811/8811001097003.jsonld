@@ -53,6 +53,8 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TM7011",
+    "ma:distributionCode": "SITJ15011",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "フラッピー",
-    "schema:version": "X1D版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S6G4101",
     "schema:gamePlatform": {
       "@id": "gps:X1D"
     },

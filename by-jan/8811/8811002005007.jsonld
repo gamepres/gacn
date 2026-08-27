@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "女子寮パニック",
-    "schema:version": "初期",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

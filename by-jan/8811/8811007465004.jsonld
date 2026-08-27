@@ -53,6 +53,7 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TMB012",
     "schema:gamePlatform": {
       "@id": "gps:MZ80B"
     },

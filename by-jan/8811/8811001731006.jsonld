@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "野球拳",
-    "schema:version": "MZ-1200版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "2800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "Q1036",
+    "ma:distributionCode": "SHHI17010",
     "schema:gamePlatform": {
       "@id": "gps:MZ1200"
     },

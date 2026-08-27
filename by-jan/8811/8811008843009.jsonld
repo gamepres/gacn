@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ぶた丸パンツ",
-    "schema:version": "初版版",
     "schema:brand": "ハル (HAL)",
     "schema:publisher": {
       "@type": "schema:Organization",

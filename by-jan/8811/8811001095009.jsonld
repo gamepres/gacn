@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スネーク＆スネーク",
-    "schema:version": "MZ-2000版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TM2008",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

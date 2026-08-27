@@ -54,6 +54,7 @@
     "schema:price": "10800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4981488044105",
+    "schema:productID": "MP40031040",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

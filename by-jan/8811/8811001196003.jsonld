@@ -53,6 +53,7 @@
     },
     "schema:price": "5000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LA1015",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "デゼニランド",
-    "schema:version": "3インチ初版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XD2001",
     "schema:gamePlatform": {
       "@id": "gps:X1D"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Duel",
-    "schema:version": "通常版",
     "schema:brand": "ケイエスケイ (KSK)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "アレンジボール",
-    "schema:version": "ディスク版",
     "schema:brand": "ポニカ (Ponica)",
     "schema:publisher": {
       "@type": "schema:Organization",

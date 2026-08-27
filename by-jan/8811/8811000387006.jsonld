@@ -53,6 +53,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TZ1001",
+    "ma:distributionCode": "SITJ18001",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

@@ -53,6 +53,8 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "F78K108",
+    "ma:distributionCode": "FUKN13012",
     "schema:gamePlatform": {
       "@id": "gps:FMMicro8"
     },

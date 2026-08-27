@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "シミュレーションパック ルンガ沖夜戦 レストラン経営ゲーム",
-    "schema:version": "8001版",
     "schema:brand": "光栄マイコンシステム (Koei Micom System)",
     "schema:publisher": {
       "@type": "schema:Organization",

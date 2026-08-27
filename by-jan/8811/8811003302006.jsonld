@@ -53,6 +53,7 @@
     },
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SJKN12004",
     "schema:gamePlatform": {
       "@id": "gps:MZ2500"
     },

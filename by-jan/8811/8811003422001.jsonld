@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドラゴンスレイヤーⅣ",
-    "schema:version": "MSX版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

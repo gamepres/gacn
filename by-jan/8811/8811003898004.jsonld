@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "グロブダー",
-    "schema:version": "テープ版",
     "schema:brand": "マイコンソフト (Micom Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3203156",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -63,6 +63,7 @@
       "@id": "gps:Floppy5_25_2HD"
     },
     "ma:mediaFormat": "5.25インチ フロッピーディスク",
+    "schema:materialExtent": "2 computer disc cartridges",
     "ma:materialIdentifier": "8811002138002",
     "gps:warrantedHardware": [
       "X68000"

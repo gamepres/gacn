@@ -54,6 +54,8 @@
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4957227304113",
+    "schema:productID": "30411",
+    "ma:distributionCode": "FUMN29003",
     "schema:gamePlatform": {
       "@id": "gps:FM77AV"
     },

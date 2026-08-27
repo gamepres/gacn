@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XD2005",
     "schema:gamePlatform": {
       "@id": "gps:X1D"
     },

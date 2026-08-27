@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "NHS69",
     "schema:gamePlatform": {
       "@id": "gps:X1Turbo"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ファンキーモンキー",
-    "schema:version": "テープ版",
     "schema:brand": "ポリシー (Policy)",
     "schema:publisher": {
       "@type": "schema:Organization",

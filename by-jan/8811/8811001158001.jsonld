@@ -53,6 +53,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "X1006G",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

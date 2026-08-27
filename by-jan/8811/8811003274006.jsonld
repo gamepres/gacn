@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ナイトライフ",
-    "schema:version": "ディスク・初版",
     "schema:brand": "光栄マイコンシステム (Koei Micom System)",
     "schema:publisher": {
       "@type": "schema:Organization",

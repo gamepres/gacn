@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "バトル オブ ヒーロー",
-    "schema:version": "旧パッケージ",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

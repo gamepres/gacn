@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "A51020",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

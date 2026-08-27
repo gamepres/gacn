@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ハイドライド",
-    "schema:version": "ディスク・66版",
     "schema:brand": "ティーアンドイーソフト (T&E Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

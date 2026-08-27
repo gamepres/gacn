@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "バクテリアエスケープ",
-    "schema:version": "旧型番",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

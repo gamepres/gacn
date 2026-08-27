@@ -53,6 +53,7 @@
     },
     "schema:price": "4200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TA9513",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

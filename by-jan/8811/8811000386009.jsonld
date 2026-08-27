@@ -53,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SITJ18004",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

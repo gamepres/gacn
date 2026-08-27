@@ -53,6 +53,7 @@
     },
     "schema:price": "8800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "F5004",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

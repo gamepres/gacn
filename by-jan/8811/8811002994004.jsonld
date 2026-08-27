@@ -54,6 +54,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XD2505",
     "schema:gamePlatform": {
       "@id": "gps:X1D"
     },

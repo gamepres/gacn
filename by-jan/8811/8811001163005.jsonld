@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "タイガー・コンバット",
-    "schema:version": "旧版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "3200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "X1028G",
+    "ma:distributionCode": "SIHI16024",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

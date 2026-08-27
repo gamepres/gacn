@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "くわがた虫さまのお通りだい",
-    "schema:version": "MZ-2000版",
     "schema:brand": "ポニカ (Ponica)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "2800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "K28H5005",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "女子大生プライベート",
-    "schema:version": "テープ版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

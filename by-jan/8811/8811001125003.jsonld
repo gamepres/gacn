@@ -55,6 +55,7 @@
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988641002811",
     "schema:productID": "HDS02",
+    "ma:distributionCode": "SJHD11001",
     "schema:gamePlatform": {
       "@id": "gps:X1Turbo"
     },

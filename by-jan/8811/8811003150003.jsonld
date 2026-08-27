@@ -53,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "L58M5085",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ゴルフ狂",
-    "schema:version": "ディスク・初版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LD1002",
+    "ma:distributionCode": "FUHI13053",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

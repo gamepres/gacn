@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スーパーベースボール",
-    "schema:version": "88版",
     "schema:brand": "タイニーソフト (Tinysoft)",
     "schema:publisher": {
       "@type": "schema:Organization",

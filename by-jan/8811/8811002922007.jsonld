@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ヴォルガード",
-    "schema:version": "ロム・型番P2版",
+    "schema:version": "型番P2版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",

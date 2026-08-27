@@ -54,6 +54,8 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988607102968",
+    "schema:productID": "ZH1063",
+    "ma:distributionCode": "SJHI13002",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

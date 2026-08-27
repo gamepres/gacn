@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "任天堂のテニス",
-    "schema:version": "ディスク版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "A51017",
+    "ma:distributionCode": "SIHI16178",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

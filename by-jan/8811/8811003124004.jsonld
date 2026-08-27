@@ -53,6 +53,7 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "SJHB22003",
     "schema:gamePlatform": {
       "@id": "gps:MZ2500"
     },

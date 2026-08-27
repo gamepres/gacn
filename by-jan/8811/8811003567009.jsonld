@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ミスターライオン",
-    "schema:version": "テープ版",
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [

@@ -54,6 +54,7 @@
     "schema:price": "14800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4990951924028",
+    "schema:productID": "HD92402",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

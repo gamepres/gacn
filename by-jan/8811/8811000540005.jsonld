@@ -53,6 +53,7 @@
     },
     "schema:price": "6500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TEC409",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

@@ -54,6 +54,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988652300012",
+    "ma:distributionCode": "SIBG16002",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

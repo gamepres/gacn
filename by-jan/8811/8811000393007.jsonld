@@ -53,6 +53,7 @@
     },
     "schema:price": "5300",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3201215",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

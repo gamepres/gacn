@@ -53,6 +53,8 @@
     },
     "schema:price": "6500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "SDC409",
+    "ma:distributionCode": "FUBT13012",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

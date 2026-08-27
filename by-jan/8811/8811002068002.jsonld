@@ -53,6 +53,8 @@
     },
     "schema:price": "4000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TX1007",
+    "ma:distributionCode": "SITJ16007",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

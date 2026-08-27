@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "銀河を救え",
-    "schema:version": "テープ版",
     "schema:brand": "レーベンソフト (Leben Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

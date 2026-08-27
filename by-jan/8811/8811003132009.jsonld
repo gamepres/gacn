@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUHB23010",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

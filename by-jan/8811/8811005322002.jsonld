@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "アレンジボール",
-    "schema:version": "テープ版",
     "schema:brand": "ポニカ (Ponica)",
     "schema:publisher": {
       "@type": "schema:Organization",

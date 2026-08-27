@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "伊忍道 打倒信長 with サウンドウェア",
-    "schema:version": "ロム・サウンドウェア付版",
+    "schema:version": "サウンドウェア付版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",

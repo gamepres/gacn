@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "タイムパラドックス",
-    "schema:version": "88版",
     "schema:brand": "ハドソンソフト (Hudson Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ソーサリアン",
-    "schema:version": "SR・更新版",
+    "schema:version": "更新版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

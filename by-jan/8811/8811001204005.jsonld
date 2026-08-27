@@ -53,6 +53,8 @@
     },
     "schema:price": "3000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WA1054",
+    "ma:distributionCode": "SHHI18053",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

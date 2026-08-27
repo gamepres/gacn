@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "The Black Onyx",
-    "schema:version": "テープ版・再販版",
+    "schema:version": "再販版",
     "schema:brand": "ビーピーエス (BPS)",
     "schema:publisher": {
       "@type": "schema:Organization",

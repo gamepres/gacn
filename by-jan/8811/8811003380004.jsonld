@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ぐっちゃん ばんく",
-    "schema:version": "ディスク版",
     "schema:brand": "ソフトバンク (Softbank)",
     "schema:publisher": {
       "@type": "schema:Organization",

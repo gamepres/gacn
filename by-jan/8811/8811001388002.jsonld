@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "地底探険",
-    "schema:version": "8001版",
     "schema:brand": "光栄マイコンシステム (Koei Micom System)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -53,6 +53,8 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TA5511",
+    "ma:distributionCode": "SIBT16010",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

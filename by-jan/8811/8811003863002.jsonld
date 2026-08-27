@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "エレキランド",
-    "schema:version": "ディスク版",
     "schema:brand": "ラムソフト (RAM Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

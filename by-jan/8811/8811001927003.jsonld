@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ウイングマン",
-    "schema:version": "テープ版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

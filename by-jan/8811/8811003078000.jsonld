@@ -53,6 +53,7 @@
     },
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "F3501~02",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

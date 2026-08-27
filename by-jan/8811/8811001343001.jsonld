@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ウルトラ四人麻雀",
-    "schema:version": "初版",
     "schema:brand": "ツクモオリジナル (Tsukumo Original)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "アンドロメダ帝国の伝説",
-    "schema:version": "ディスク版",
     "schema:brand": "アヴァロンヒル (Avalon Hill)",
     "schema:publisher": {
       "@type": "schema:Organization",

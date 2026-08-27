@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "サイキックウォー",
-    "schema:version": "ロム版",
     "schema:brand": "工画堂 (Kogado)",
     "schema:publisher": {
       "@type": "schema:Organization",

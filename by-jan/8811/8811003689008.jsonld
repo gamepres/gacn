@@ -54,6 +54,8 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "TX1014",
+    "ma:distributionCode": "SITJ16014",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

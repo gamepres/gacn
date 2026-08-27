@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ソーサリアン・ユーティリティーDISK SORCERIAN SYSTEM UTILITY Vol. 1",
-    "schema:version": "SR版",
     "schema:brand": "ファルコム (Falcom)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "任天堂のゴルフ",
-    "schema:version": "ディスク版",
     "schema:brand": "任天堂 (Nintendo)",
     "schema:publisher": {
       "@type": "schema:Organization",

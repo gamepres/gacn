@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ばってんタヌキの大冒険",
-    "schema:version": "88版",
     "schema:brand": "テクノソフト (Tecno Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "6900",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "NETJ12020",
     "schema:gamePlatform": {
       "@id": "gps:PC8801"
     },

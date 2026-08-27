@@ -54,6 +54,7 @@
     "schema:price": "14800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988615000348",
+    "ma:distributionCode": "SJKN13002",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Oak Hills Country Club アルバトロス 名門コースⅠ 拡張コース",
-    "schema:version": "77版",
     "schema:brand": "テレネット (Telenet)",
     "schema:publisher": {
       "@type": "schema:Organization",

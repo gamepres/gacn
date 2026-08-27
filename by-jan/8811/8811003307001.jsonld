@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "団地妻の誘惑",
-    "schema:version": "ディスク版",
     "schema:brand": "光栄 (Koei)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "ma:distributionCode": "FUKN13029",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ヴォルガード",
-    "schema:version": "テープ版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",
@@ -54,6 +53,8 @@
     },
     "schema:price": "4500",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "F2G0105",
+    "ma:distributionCode": "FUDF13014",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

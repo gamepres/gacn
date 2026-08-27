@@ -53,6 +53,7 @@
     },
     "schema:price": "3200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "QA2001",
     "schema:gamePlatform": {
       "@id": "gps:MZ700"
     },

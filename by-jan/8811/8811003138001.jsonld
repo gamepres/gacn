@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ゴルゴ13 狼の巣",
-    "schema:version": "ロム版",
     "schema:brand": "ポニカ (Ponica)",
     "schema:publisher": {
       "@type": "schema:Organization",

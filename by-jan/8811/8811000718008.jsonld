@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "トリッキー",
-    "schema:version": "ディスク版",
     "schema:brand": "テレネット (Telenet)",
     "schema:publisher": {
       "@type": "schema:Organization",

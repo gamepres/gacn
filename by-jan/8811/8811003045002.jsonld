@@ -53,6 +53,7 @@
     },
     "schema:price": "4800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "XD1002",
     "schema:gamePlatform": {
       "@id": "gps:X1D"
     },

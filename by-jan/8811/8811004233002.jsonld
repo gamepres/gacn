@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "セーリングクルーザー入門 太平洋横断11,000km",
-    "schema:version": "8001mkII版",
     "schema:brand": "ライブハウスアロー (Livehouse Arrow)",
     "schema:publisher": {
       "@type": "schema:Organization",

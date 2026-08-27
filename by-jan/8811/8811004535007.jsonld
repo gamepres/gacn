@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "F-15 ストライクイーグル",
-    "schema:version": "ディスク版",
     "schema:brand": "システムソフト (System Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ウットイ",
-    "schema:version": "FM-16β版",
     "schema:brand": "コムパック (Compac)",
     "schema:publisher": {
       "@type": "schema:Organization",

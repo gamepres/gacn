@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "うっでいぽこ",
-    "schema:version": "初版",
     "schema:brand": "デービーソフト (dB-SOFT)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "BASICコンパイラ",
-    "schema:version": "テープ版",
     "schema:brand": "ソフトウエスト (Soft West)",
     "schema:publisher": {
       "@type": "schema:Organization",

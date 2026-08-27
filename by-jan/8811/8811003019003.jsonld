@@ -53,6 +53,8 @@
     },
     "schema:price": "5800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "EQ1022",
+    "ma:distributionCode": "SIHI18009",
     "schema:gamePlatform": {
       "@id": "gps:MZ1500"
     },

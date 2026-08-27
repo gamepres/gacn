@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "Super大戦略68K",
-    "schema:version": "旧版",
     "schema:brand": "システムソフト (System Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

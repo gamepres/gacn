@@ -24,7 +24,7 @@
         "@value": "computer city zenon",
         "@language": "ja-Latn"
       },
-      "空中浮遊都市ゼノン",
+      "空間浮遊都市ゼノン",
       {
         "@value": "クウカン フユウ トシ ゼノン",
         "@language": "ja-Hrkt"
@@ -34,8 +34,7 @@
         "@language": "ja-Latn-hepburn"
       }
     ],
-    "rdfs:label": "空中浮遊都市ゼノン",
-    "schema:version": "テープ版",
+    "rdfs:label": "空間浮遊都市ゼノン",
     "schema:brand": "マイコンソフト (Micom Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

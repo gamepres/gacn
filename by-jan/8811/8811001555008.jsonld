@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "DP3205002",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },

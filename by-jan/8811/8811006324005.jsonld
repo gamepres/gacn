@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ポピュラス",
-    "schema:version": "NOTE専用版",
     "schema:brand": "イマジニア (Imagineer)",
     "schema:publisher": {
       "@type": "schema:Organization",

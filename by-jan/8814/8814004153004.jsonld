@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "gps": "https://www.gamepres.org/vocab#",
+    "rcgs": "https://collection.rcgs.jp/terms/",
+    "schema": "https://schema.org/",
+    "ma": "https://mediaarts-db.artmuseums.go.jp/data/property#",
+    "class": "https://mediaarts-db.artmuseums.go.jp/data/class#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cc": "http://creativecommons.org/ns#"
+  },
+  "@graph": {
+    "@id": "https://gacn.jp/8814004153004",
+    "@type": [
+      "class:GameRelatedItem",
+      "schema:Book",
+      "gps:PrintedMatter"
+    ],
+    "schema:additionalType": {
+      "@id": "class:GM"
+    },
+    "schema:name": [
+      {
+        "@value": "far the earth no jakotei koryaku guide",
+        "@language": "ja-Latn"
+      },
+      "ファージアスの邪皇帝 公式ガイド",
+      {
+        "@value": "ファージアス ノ ジャコウテイ コウリャク ガイド",
+        "@language": "ja-Hrkt"
+      },
+      {
+        "@value": "fājiasu no jakōtei kōryaku gaido",
+        "@language": "ja-Latn-hepburn"
+      }
+    ],
+    "rdfs:label": "ファージアスの邪皇帝 公式ガイド",
+    "schema:publisher": {
+      "@type": "schema:Organization",
+      "schema:legalName": [
+        "株式会社角川書店",
+        {
+          "@value": "Kabushiki Gaisha Kadokawa Shoten",
+          "@language": "ja-Latn"
+        },
+        {
+          "@value": "カブシキガイシャカドカワショテン",
+          "@language": "ja-Hrkt"
+        }
+      ],
+      "schema:name": "角川書店"
+    },
+    "schema:price": "960",
+    "schema:priceCurrency": "JPY",
+    "schema:inLanguage": "ja",
+    "schema:locationCreated": "JP",
+    "ma:materialIdentifier": "8814004153004",
+    "dcterms:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "schema:license": {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dcterms:rights": "Bibliographic metadata: licensed CC0 (public domain dedication). The underlying printed publication remains in copyright; reproduction and public transmission are not authorized by this record. Cover thumbnail imagery is displayed under Article 47-5 of the Japanese Copyright Act.",
+    "schema:image": {
+      "@type": "schema:ImageObject",
+      "schema:contentUrl": "https://www.gamepres.org/wp/wp-content/uploads/cover-main_96dpi/cf_raw20241204-0020.webp",
+      "schema:encodingFormat": "image/webp",
+      "schema:dateCreated": "2024-12-04",
+      "schema:copyrightHolder": {
+        "@type": "schema:Organization",
+        "schema:name": "Kadokawa Shoten",
+        "schema:legalName": [
+          "株式会社角川書店",
+          {
+            "@value": "Kabushiki Gaisha Kadokawa Shoten",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "カブシキガイシャカドカワショテン",
+            "@language": "ja-Hrkt"
+          }
+        ]
+      },
+      "schema:copyrightYear": 1992,
+      "schema:copyrightNotice": "© 1992 Kadokawa Shoten",
+      "dcterms:rights": "© 1992 Kadokawa Shoten. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:license": {
+        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+      },
+      "cc:useGuidelines": {
+        "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
+      }
+    },
+    "schema:provider": {
+      "@type": "class:Supplement",
+      "schema:url": "https://gacn.jp/8814004153004",
+      "ma:materialIdentifier": "8814004153004",
+      "ma:holdingAgent": {
+        "@id": "https://www.gamepres.org/",
+        "@type": "class:Agent",
+        "schema:url": "https://www.gamepres.org/",
+        "ma:twitter": "https://x.com/gamepres",
+        "schema:email": "info@gamepres.org",
+        "schema:startDate": "2011-09-27",
+        "schema:name": [
+          "NPO Game Preservation Society",
+          "特定非営利活動法人ゲーム保存協会",
+          {
+            "@value": "Tokuteihieiri Katsudōhōjin Gēmu Hozonkyōkai",
+            "@language": "ja-Latn"
+          },
+          {
+            "@value": "トクテイヒエイリカツドウホウジンゲームホゾンキョウカイ",
+            "@language": "ja-Hrkt"
+          }
+        ],
+        "schema:alternateName": "GPS",
+        "rdfs:label": "特定非営利活動法人ゲーム保存協会",
+        "schema:additionalType": {
+          "@id": "class:CO"
+        }
+      }
+    },
+    "schema:genre": [
+      "攻略本",
+      "ゲーム関連資料"
+    ],
+    "schema:datePublished": "1992-09-21",
+    "schema:isbn": "4047070157"
+  }
+}

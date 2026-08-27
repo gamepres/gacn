@@ -54,6 +54,8 @@
     },
     "schema:price": "5000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S6L0021",
+    "ma:distributionCode": "SIDF16029",
     "schema:gamePlatform": {
       "@id": "gps:X1CF"
     },

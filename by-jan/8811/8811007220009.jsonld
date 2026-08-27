@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "メルヘン・ヴェール 1️⃣",
-    "schema:version": "88版",
     "schema:brand": "サコム (Sacom)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -53,6 +53,8 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S11G5111",
+    "ma:distributionCode": "SJMV22001",
     "schema:gamePlatform": {
       "@id": "gps:MZ2500"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "6800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "MF302005",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
     },

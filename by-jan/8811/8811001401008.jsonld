@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "投資ゲーム",
-    "schema:version": "8001版初期",
     "schema:brand": "光栄マイコンシステム (Koei Micom System)",
     "schema:publisher": {
       "@type": "schema:Organization",

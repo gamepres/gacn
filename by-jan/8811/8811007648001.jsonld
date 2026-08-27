@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "スーパーベースボール",
-    "schema:version": "8001mkII版",
     "schema:brand": "タイニーソフト (Tinysoft)",
     "schema:publisher": {
       "@type": "schema:Organization",

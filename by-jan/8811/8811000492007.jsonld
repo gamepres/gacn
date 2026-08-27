@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "リザード",
-    "schema:version": "ディスク版",
     "schema:brand": "クリスタルソフト (X'TAL Soft)",
     "schema:publisher": {
       "@type": "schema:Organization",

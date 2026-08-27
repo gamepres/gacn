@@ -53,6 +53,8 @@
     },
     "schema:price": "3200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "LA1023",
+    "ma:distributionCode": "FUHI13018",
     "schema:gamePlatform": {
       "@id": "gps:FM7"
     },

@@ -53,6 +53,7 @@
     },
     "schema:price": "4200",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "WA1013G",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

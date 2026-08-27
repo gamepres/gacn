@@ -54,6 +54,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988615000621",
+    "ma:distributionCode": "SJKN11008",
     "schema:gamePlatform": {
       "@id": "gps:X1Turbo"
     },

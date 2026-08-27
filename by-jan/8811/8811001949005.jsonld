@@ -35,7 +35,7 @@
       }
     ],
     "rdfs:label": "ドア・ドア",
-    "schema:version": "テープ・再販mkII対応版",
+    "schema:version": "再販mkII対応版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",

@@ -53,6 +53,8 @@
     },
     "schema:price": "6000",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "S3L0022/S3L0023",
+    "ma:distributionCode": "SHDF11002",
     "schema:gamePlatform": {
       "@id": "gps:MZ2000"
     },

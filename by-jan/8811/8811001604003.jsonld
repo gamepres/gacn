@@ -35,7 +35,6 @@
       }
     ],
     "rdfs:label": "ドア・ドア",
-    "schema:version": "テープ・初版",
     "schema:brand": "エニックス (Enix)",
     "schema:publisher": {
       "@type": "schema:Organization",
