@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -39,13 +40,13 @@
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [
-        "ビーピーエス",
+        "株式会社ビーピーエス",
         {
-          "@value": "BPS",
+          "@value": "Kabushiki Gaisha BPS",
           "@language": "ja-Latn"
         },
         {
-          "@value": "ビーピーエス",
+          "@value": "カブシキガイシャビーピーエス",
           "@language": "ja-Hrkt"
         }
       ],
@@ -53,6 +54,8 @@
     },
     "schema:price": "8800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "NEBP15002",
+    "ma:distributionCode": "NEBP15002",
     "schema:gamePlatform": {
       "@id": "gps:PC9801"
     },
@@ -82,11 +85,15 @@
       "ma:materialIdentifier": "8811007292006",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

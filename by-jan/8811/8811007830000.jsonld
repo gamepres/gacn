@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -67,38 +68,19 @@
     "schema:datePublished": "1993",
     "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
+      "PC-286 STD(286)",
       "PC-386 STD(386)",
       "PC-486GF2(486)",
-      "PC-9801BA/U2",
-      "PC-9801BX/U2",
-      "PC-9801CS2",
-      "PC-9801DA/U2",
-      "PC-9801DS/U2",
-      "PC-9801ES2",
-      "PC-9801FA/U2",
-      "PC-9801FS/U2",
-      "PC-9801NA",
-      "PC-9801NA/C",
-      "PC-9801NC",
-      "PC-9801NS/E",
-      "PC-9801NS/L",
-      "PC-9801NS/R",
-      "PC-9801NS/T",
-      "PC-9801NX/C",
-      "PC-9801US",
-      "PC-9821Ae/U2",
-      "PC-9821Af/U9W",
-      "PC-9821Ap/U2",
-      "PC-9821As/U2",
-      "PC-9821Be/U7W",
-      "PC-9821Bp/U7W",
-      "PC-9821Bs/U7W",
-      "PC-9821Ce model S1"
+      "PC-9801UV2",
+      "PC-9801VM2"
     ],
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811007830000#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "インストールディスク",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -124,11 +106,15 @@
       "ma:materialIdentifier": "8811007830000",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -67,24 +68,17 @@
     "schema:datePublished": "1993",
     "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
-      "PC-386 STD(386)",
-      "PC-486GF2(486)",
-      "PC-9801BA/M2",
-      "PC-9801BX/M2",
-      "PC-9801DA2",
-      "PC-9801FA2",
-      "PC-9801FS2",
-      "PC-9801RA2",
-      "PC-9821Ae/M2",
-      "PC-9821Af/M9W",
-      "PC-9821Ap/M2",
-      "PC-9821As/M2",
-      "PC-98RL model 2"
+      "PC-9801UX21",
+      "PC-9801VX2",
+      "PC-9821 model S1"
     ],
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811007831007#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "インストールディスク",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -110,11 +104,15 @@
       "ma:materialIdentifier": "8811007831007",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

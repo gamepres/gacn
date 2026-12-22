@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -53,6 +54,7 @@
     },
     "schema:price": "8800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "AB0015",
     "schema:gamePlatform": {
       "@id": "gps:PC8801"
     },
@@ -65,13 +67,15 @@
     "schema:materialExtent": "2 computer disc cartridges",
     "ma:materialIdentifier": "8811008125006",
     "gps:warrantedHardware": [
-      "HX-23(MSX2)",
-      "ML-8000(MSX)"
+      "PC-8801"
     ],
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811008125006#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "(会社編)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -85,7 +89,10 @@
       },
       {
         "@id": "https://gacn.jp/8811008125006#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "(個人編)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -111,11 +118,15 @@
       "ma:materialIdentifier": "8811008125006",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -55,6 +56,7 @@
     "schema:price": "12800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988160880044",
+    "schema:gtin13": "4988160880044",
     "schema:gamePlatform": {
       "@id": "gps:PC8801mkIIMR"
     },
@@ -78,7 +80,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811007440001#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅰ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -92,7 +97,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007440001#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅱ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -106,7 +114,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007440001#A-03",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅲ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 3,
@@ -120,7 +131,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007440001#A-04",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅳ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 4,
@@ -134,7 +148,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007440001#A-05",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅴ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 5,
@@ -160,11 +177,15 @@
       "ma:materialIdentifier": "8811007440001",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -183,6 +204,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }

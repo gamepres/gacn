@@ -1,7 +1,7 @@
 # GACN — Game Archive Control Number
 
 RDF/JSON-LD catalog of vintage Japanese games and related materials,
-published by the **Game Preservation Society** (特定非営利活動法人ゲーム保存協会 / NPO Game Preservation Society, Tokyo, Japan).
+published by the **Game Preservation Society** (特定非営利活動法人ゲーム保存協会 / NPO Game Preservation Society, Tōkyō, Japan).
 
 日本語版は下にあります — [Japanese version below](#日本語).
 
@@ -23,16 +23,32 @@ code is recorded separately in the RDF record as `schema:gtin`.
 
 This repository publishes the full catalog as Linked Open Data:
 
+- **A list with one line per record**: `gacn-list.tsv`.
 - **Per-record JSON-LD files**, sharded by identifier prefix
   (e.g. `by-jan/8811/8811000742003.jsonld` — the `by-jan/` directory
   name is historical; the shard key is the first four digits of the
   GACN).
 - **A combined bundle** containing all records in a single file.
-- **Regenerated automatically** when the upstream GPS database changes.
+- **Regenerated** when a new edition of the catalog database is published.
 
 The content is released under **CC0 1.0 Universal** (public domain
 dedication). You may copy, modify, distribute, and use the data,
 including for commercial purposes, without asking permission.
+
+## Looking for one item? Start with the list
+
+**[`gacn-list.tsv`](gacn-list.tsv)** has one line per record: identifier,
+title, reading, machine, medium, the machines named on the package,
+publisher, date, product code, and the path of the record's file.
+
+1. Search `gacn-list.tsv` for the title, the machine or the identifier.
+2. Open only that record's file, at the path given in the `file` column
+   (e.g. `by-jan/8811/8811004662000.jsonld`).
+
+This is the way for people, scripts and AI assistants alike. The combined
+bundle is a single file of more than 50 MB, meant for loading the whole
+catalog into a database, not for looking something up. An empty cell means
+that the catalog does not record the value.
 
 ## Vocabulary
 
@@ -95,6 +111,7 @@ gacn/
 ├── README.md                  This file
 ├── LICENSE                    CC0 1.0 Universal
 ├── MANIFEST.json              Generation stats (record counts, timestamp)
+├── gacn-list.tsv              One line per record: look an item up here
 ├── by-jan/                    Per-record files, sharded by GACN prefix
 │   ├── 8811/
 │   │   ├── 8811000742003.jsonld
@@ -112,7 +129,7 @@ When citing data from this catalog in academic or curatorial work,
 please use the following form:
 
 > Game Preservation Society. *GACN — Game Archive Control Number*.
-> RDF/JSON-LD catalog. Tokyo: Game Preservation Society.
+> RDF/JSON-LD catalog. Tōkyō: Game Preservation Society.
 > Retrieved from <https://github.com/gamepres/gacn>
 
 For a specific record, append the GACN:
@@ -122,7 +139,7 @@ For a specific record, append the GACN:
 
 ## About the Game Preservation Society
 
-The Game Preservation Society is a Tokyo-based non-profit dedicated
+The Game Preservation Society is a Tōkyō-based non-profit dedicated
 to the preservation of vintage Japanese games and related materials,
 with a particular focus on software released between the late 1970s
 and the 1990s. GPS maintains a physical archive of original software,
@@ -162,14 +179,30 @@ GACN は GPS **独自の識別子**であり、JAN コードとは独立して�
 
 本リポジトリは、そのカタログ全体を Linked Open Data として公開します:
 
+- **1レコード1行の一覧**:`gacn-list.tsv`
 - **レコード単位の JSON-LD ファイル**(識別子の先頭4桁で分類。
   例:`by-jan/8811/8811000742003.jsonld`。`by-jan/` というディレクトリ
   名は歴史的なもので、分類キーは GACN の先頭4桁です)
 - **統合バンドル**(全レコードを 1 ファイルにまとめたもの)
-- 上流の GPS データベース更新時に**自動再生成**
+- カタログのデータベースの新しい版を公開するたびに**再生成**
 
 データは **CC0 1.0 Universal**(パブリックドメイン提供)で公開しています。
 許可なく、商用・非商用を問わず、複製・改変・配布・利用が可能です。
+
+## 一件だけ調べたいときは、まず一覧から
+
+**[`gacn-list.tsv`](gacn-list.tsv)** は、1レコードを1行にまとめた一覧です。
+識別子、タイトル、読み、機種、媒体、パッケージに記載された機種、発売元、
+日付、型番、各レコードのファイルの場所を収録しています。
+
+1. `gacn-list.tsv` で、タイトル・機種・識別子を検索します。
+2. `file` 列にある場所のファイルだけを開きます
+   (例:`by-jan/8811/8811004662000.jsonld`)。
+
+人が調べる場合も、プログラムや AI アシスタントが調べる場合も同じです。
+統合バンドルは 50 MB を超える 1 つのファイルで、カタログ全体をデータベースに
+読み込むためのものであり、検索には向きません。空欄は、カタログにその情報の
+記録がないことを示します。
 
 ## 使用語彙
 
@@ -230,6 +263,7 @@ gacn/
 ├── README.md                  本ファイル
 ├── LICENSE                    CC0 1.0 Universal
 ├── MANIFEST.json              生成統計(レコード数、生成日時)
+├── gacn-list.tsv              1レコード1行の一覧(検索はここから)
 ├── by-jan/                    レコード単位ファイル(GACN 先頭4桁別)
 │   ├── 8811/
 │   │   ├── 8811000742003.jsonld

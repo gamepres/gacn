@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -39,18 +40,19 @@
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [
-        "株式会社日本テレネット",
+        "日本テレネット株式会社",
         {
-          "@value": "Kabushiki Gaisha Telenet Japan",
+          "@value": "Nippon Telenet Kabushiki Gaisha",
           "@language": "ja-Latn"
         },
         {
-          "@value": "カブシキガイシャニホンテレネット",
+          "@value": "ニホンテレネットカブシキガイシャ",
           "@language": "ja-Hrkt"
         }
       ],
       "schema:name": "日本テレネット"
     },
+    "schema:productID": "NT300",
     "schema:gamePlatform": {
       "@id": "gps:MSX"
     },
@@ -80,11 +82,15 @@
       "ma:materialIdentifier": "8811008845003",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

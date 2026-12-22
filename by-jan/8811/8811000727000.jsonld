@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -55,6 +56,9 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4956027040016",
+    "schema:gtin13": "4956027040016",
+    "schema:productID": "NFNW17007",
+    "ma:distributionCode": "NFNW17007",
     "schema:gamePlatform": {
       "@id": "gps:PC8801mkIISR"
     },
@@ -82,7 +86,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811000727000#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "PROGRAM",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -96,7 +103,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000727000#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "DISK A",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -110,7 +120,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000727000#A-03",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "DISK B",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 3,
@@ -124,7 +137,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000727000#A-04",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "USER",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 4,
@@ -150,11 +166,15 @@
       "ma:materialIdentifier": "8811000727000",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -173,6 +193,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }

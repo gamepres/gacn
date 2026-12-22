@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -69,13 +70,12 @@
     "gps:warrantedHardware": [
       "PC-286 STD(286)",
       "PC-386 STD(386)",
-      "PC-9801CV21",
-      "PC-9801ES2",
-      "PC-9801EX2",
-      "PC-9801LS2",
-      "PC-9801NOTE",
-      "PC-9801UV11",
-      "PC-9801UX21"
+      "PC-486GF2(486)",
+      "PC-586RV2(586)",
+      "PC-9801",
+      "PC-9801UX21",
+      "PC-9801VX2",
+      "PC-9821 model S1"
     ],
     "dcterms:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
@@ -90,11 +90,15 @@
       "ma:materialIdentifier": "8811007832004",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

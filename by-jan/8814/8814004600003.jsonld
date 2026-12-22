@@ -24,7 +24,7 @@
         "@value": "family computer hissho card book dai 1 kan",
         "@language": "ja-Latn"
       },
-      "ファミリーコンピュータ必勝カードブック （第1巻）",
+      "ファミリーコンピュータ必勝カードブック（第1巻）",
       {
         "@value": "ファミリー コンピュータ ヒッショウ カード ブック ダイ イッ カン",
         "@language": "ja-Hrkt"
@@ -34,7 +34,7 @@
         "@language": "ja-Latn-hepburn"
       }
     ],
-    "rdfs:label": "ファミリーコンピュータ必勝カードブック （第1巻）",
+    "rdfs:label": "ファミリーコンピュータ必勝カードブック（第1巻）",
     "schema:publisher": {
       "@type": "schema:Organization",
       "schema:legalName": [
@@ -68,11 +68,15 @@
       "ma:materialIdentifier": "8814004600003",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -96,6 +100,7 @@
       "攻略本",
       "ゲーム関連資料"
     ],
-    "schema:datePublished": "1986-01-10"
+    "schema:datePublished": "1986-01-10",
+    "schema:dateModified": "2026-11-23"
   }
 }

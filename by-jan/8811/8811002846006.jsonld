@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -53,6 +54,7 @@
     },
     "schema:price": "3800",
     "schema:priceCurrency": "JPY",
+    "schema:productID": "NECP12055",
     "ma:distributionCode": "NECP12055",
     "schema:gamePlatform": {
       "@id": "gps:PC8801"
@@ -74,7 +76,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811002846006#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "(A)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -88,7 +93,10 @@
       },
       {
         "@id": "https://gacn.jp/8811002846006#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "(B)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -114,11 +122,15 @@
       "ma:materialIdentifier": "8811002846006",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -137,6 +149,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }

@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -54,6 +55,8 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4967652102024",
+    "schema:gtin13": "4967652102024",
+    "schema:productID": "FURH13006",
     "ma:distributionCode": "FURH13006",
     "schema:gamePlatform": {
       "@id": "gps:FM77"
@@ -69,12 +72,18 @@
     "schema:datePublished": "1987",
     "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
-      "X1 （パソコンテレビ）"
+      "FM-77",
+      "FM77AV",
+      "FM77AV20",
+      "FM77AV40"
     ],
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811003243002#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "A",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -88,7 +97,10 @@
       },
       {
         "@id": "https://gacn.jp/8811003243002#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "B",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -114,11 +126,15 @@
       "ma:materialIdentifier": "8811003243002",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

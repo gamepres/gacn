@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -65,7 +66,9 @@
     "schema:materialExtent": "1 computer disc cartridge",
     "ma:materialIdentifier": "8811002516008",
     "gps:warrantedHardware": [
-      "ML-8000(MSX)"
+      "MZ-1200",
+      "MZ-80C",
+      "MZ-80K"
     ],
     "dcterms:license": {
       "@id": "https://creativecommons.org/publicdomain/zero/1.0/"
@@ -95,13 +98,24 @@
         ]
       },
       "schema:copyrightNotice": "© Oak",
-      "dcterms:rights": "© Oak. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:creator": {
+        "@id": "https://www.gamepres.org/"
+      },
+      "dcterms:rights": "© Oak. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings). The Game Preservation Society cannot give permission to reuse the cover art. The image file (scanning and editing) was made by the Game Preservation Society and may not be copied into other databases, websites or products without its permission. To ask: https://www.gamepres.org/en/contact-visitor/",
       "schema:license": {
-        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+        "@id": "http://rightsstatements.org/vocab/InC/1.0/"
       },
       "cc:useGuidelines": {
         "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
       }
+    },
+    "schema:subjectOf": {
+      "@id": "https://www.gamepres.org/iiif/8811002516008/manifest.json",
+      "@type": [
+        "http://iiif.io/api/presentation/3#Manifest",
+        "schema:CreativeWork"
+      ],
+      "schema:encodingFormat": "application/ld+json;profile=\"http://iiif.io/api/presentation/3/context.json\""
     },
     "schema:provider": {
       "@type": "class:Supplement",
@@ -109,11 +123,15 @@
       "ma:materialIdentifier": "8811002516008",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

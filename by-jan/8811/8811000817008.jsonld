@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -54,6 +55,7 @@
     "schema:price": "9800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988160880082",
+    "schema:gtin13": "4988160880082",
     "ma:distributionCode": "NFWO17008",
     "schema:gamePlatform": {
       "@id": "gps:PC8801mkIISR"
@@ -83,7 +85,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811000817008#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅰ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -97,7 +102,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000817008#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅱ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -111,7 +119,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000817008#A-03",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅲ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 3,
@@ -125,7 +136,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000817008#A-04",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅳ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 4,
@@ -139,7 +153,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000817008#A-05",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅴ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 5,
@@ -153,7 +170,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000817008#A-06",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅵ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 6,
@@ -167,7 +187,10 @@
       },
       {
         "@id": "https://gacn.jp/8811000817008#A-07",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "Ⅶ",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 7,
@@ -209,13 +232,24 @@
       },
       "schema:copyrightYear": 1989,
       "schema:copyrightNotice": "© 1989 Wolf Team",
-      "dcterms:rights": "© 1989 Wolf Team. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings).",
+      "schema:creator": {
+        "@id": "https://www.gamepres.org/"
+      },
+      "dcterms:rights": "© 1989 Wolf Team. Cover thumbnail displayed under Article 47-5 paragraph 1 item 1 of the Japanese Copyright Act (scope: identification / verification of holdings). The Game Preservation Society cannot give permission to reuse the cover art. The image file (scanning and editing) was made by the Game Preservation Society and may not be copied into other databases, websites or products without its permission. To ask: https://www.gamepres.org/en/contact-visitor/",
       "schema:license": {
-        "@id": "https://rightsstatements.org/vocab/InC-NC/1.0/"
+        "@id": "http://rightsstatements.org/vocab/InC/1.0/"
       },
       "cc:useGuidelines": {
         "@id": "https://www.gamepres.org/en/media/contents/thumbnail/"
       }
+    },
+    "schema:subjectOf": {
+      "@id": "https://www.gamepres.org/iiif/8811000817008/manifest.json",
+      "@type": [
+        "http://iiif.io/api/presentation/3#Manifest",
+        "schema:CreativeWork"
+      ],
+      "schema:encodingFormat": "application/ld+json;profile=\"http://iiif.io/api/presentation/3/context.json\""
     },
     "schema:provider": {
       "@type": "class:Supplement",
@@ -223,11 +257,15 @@
       "ma:materialIdentifier": "8811000817008",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -246,6 +284,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }

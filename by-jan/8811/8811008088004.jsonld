@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -55,6 +56,8 @@
     "schema:price": "12800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988610111049",
+    "schema:gtin13": "4988610111049",
+    "schema:productID": "HNS103",
     "schema:gamePlatform": {
       "@id": "gps:MSX2"
     },
@@ -84,11 +87,15 @@
       "ma:materialIdentifier": "8811008088004",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -107,6 +114,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }

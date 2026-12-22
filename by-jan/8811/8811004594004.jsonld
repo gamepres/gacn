@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -54,6 +55,7 @@
     "schema:price": "9700",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988698010470",
+    "schema:gtin13": "4988698010470",
     "schema:gamePlatform": {
       "@id": "gps:X68000"
     },
@@ -68,12 +70,15 @@
     "schema:datePublished": "1992",
     "dcterms:provenance": "Release year is informational, derived from secondary sources. Curated establishment per §6.6 (evidence-based curation methodology) of the GPS Preservation Policy is pending; the value will be confirmed or refined as the magazine-index evidence base (§6.7) extends to the release period of this title. Marked on the public catalog page with the dagger symbol (†) to indicate informational status.",
     "gps:warrantedHardware": [
-      "X1 （パソコンテレビ）"
+      "X68000"
     ],
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811004594004#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "システムディスク",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -87,7 +92,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004594004#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "オープニングディスク",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -101,7 +109,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004594004#A-03",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "シナリオディスク1「伝説の民アトゥール」",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 3,
@@ -115,7 +126,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004594004#A-04",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "シナリオディスク2「砂塵の丘陵」",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 4,
@@ -129,7 +143,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004594004#A-05",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "シナリオディスク3「褐色の衛兵」",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 5,
@@ -155,11 +172,15 @@
       "ma:materialIdentifier": "8811004594004",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

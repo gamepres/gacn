@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -53,9 +54,6 @@
     },
     "schema:price": "2000",
     "schema:priceCurrency": "JPY",
-    "schema:gamePlatform": {
-      "@id": "gps:FM7"
-    },
     "schema:inLanguage": "ja",
     "schema:locationCreated": "JP",
     "gps:mediaFormat": {
@@ -69,7 +67,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811008063001#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "SELECTED OF YsIII -vol.1-",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -95,11 +96,15 @@
       "ma:materialIdentifier": "8811008063001",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",

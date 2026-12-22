@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -54,6 +55,7 @@
     "schema:price": "7800",
     "schema:priceCurrency": "JPY",
     "schema:gtin": "4988641005416",
+    "schema:gtin13": "4988641005416",
     "schema:productID": "HDN85",
     "schema:gamePlatform": {
       "@id": "gps:PC8801mkIISR"
@@ -76,7 +78,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811004123006#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク A",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -90,7 +95,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク B",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -104,7 +112,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-03",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク C",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 3,
@@ -118,7 +129,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-04",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク D",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 4,
@@ -132,7 +146,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-05",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク E",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 5,
@@ -146,7 +163,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-06",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク F",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 6,
@@ -160,7 +180,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-07",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク G",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 7,
@@ -174,7 +197,10 @@
       },
       {
         "@id": "https://gacn.jp/8811004123006#A-08",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスク H",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 8,
@@ -200,11 +226,15 @@
       "ma:materialIdentifier": "8811004123006",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -223,6 +253,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }

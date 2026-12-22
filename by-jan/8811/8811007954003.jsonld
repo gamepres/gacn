@@ -14,7 +14,8 @@
     "@type": [
       "gps:PhysicalPackage",
       "class:GamePackage",
-      "schema:VideoGame"
+      "schema:VideoGame",
+      "schema:Product"
     ],
     "schema:additionalType": {
       "@id": "class:GM"
@@ -71,7 +72,10 @@
     "schema:hasPart": [
       {
         "@id": "https://gacn.jp/8811007954003#A-01",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスクA システム2HD (S14-G1120-L12)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 1,
@@ -85,7 +89,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007954003#A-02",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスクB エキサイト2HD (S14-G1120-L22)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 2,
@@ -99,7 +106,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007954003#A-03",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスクC さすらい2HD (S14-G1120-L32)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 3,
@@ -113,7 +123,10 @@
       },
       {
         "@id": "https://gacn.jp/8811007954003#A-04",
-        "@type": "gps:PhysicalMedium",
+        "@type": [
+          "gps:PhysicalMedium",
+          "schema:CreativeWork"
+        ],
         "rdfs:label": "ディスクD ユーザー2HD (S14-G1120-L42)",
         "gps:diskGroup": "A",
         "gps:diskGroupPosition": 4,
@@ -139,11 +152,15 @@
       "ma:materialIdentifier": "8811007954003",
       "ma:holdingAgent": {
         "@id": "https://www.gamepres.org/",
-        "@type": "class:Agent",
+        "@type": [
+          "class:Agent",
+          "schema:Organization"
+        ],
         "schema:url": "https://www.gamepres.org/",
         "ma:twitter": "https://x.com/gamepres",
         "schema:email": "info@gamepres.org",
         "schema:startDate": "2011-09-27",
+        "schema:foundingDate": "2011-09-27",
         "schema:name": [
           "NPO Game Preservation Society",
           "特定非営利活動法人ゲーム保存協会",
@@ -162,6 +179,7 @@
           "@id": "class:CO"
         }
       }
-    }
+    },
+    "schema:dateModified": "2026-11-23"
   }
 }
